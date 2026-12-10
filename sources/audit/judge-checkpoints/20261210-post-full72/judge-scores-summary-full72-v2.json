@@ -1,0 +1,1954 @@
+{
+  "schema": "judge-batch-scores-summary-v1",
+  "generatedAt": "2026-12-10T01:05:01.907643+00:00",
+  "totalUnits": 72,
+  "completeUnits": 71,
+  "incompleteErrorUnits": 1,
+  "pendingUnits": 0,
+  "partialUnits": 0,
+  "byFrameworkModel": [
+    {
+      "framework": "aa-v1.0",
+      "model": "deepseek-v41-flash-1017",
+      "totalUnits": 12,
+      "completeUnits": 12,
+      "incompleteErrorUnits": 0,
+      "pendingUnits": 0,
+      "categoryBUnits": 5,
+      "allPassCount": 1,
+      "allPassRateOverTotal": 0.08333333333333333,
+      "allPassRateOverComplete": 0.08333333333333333,
+      "microCriterionPassClean": 0.48770491803278687,
+      "microCriterionPassAll": 0.48770491803278687,
+      "macroCriterionPassClean": 0.5032865510681134,
+      "totalPassedCriteriaAll": 357,
+      "totalCriteriaAll": 732
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "glm-5-3-flash",
+      "totalUnits": 12,
+      "completeUnits": 12,
+      "incompleteErrorUnits": 0,
+      "pendingUnits": 0,
+      "categoryBUnits": 1,
+      "allPassCount": 0,
+      "allPassRateOverTotal": 0.0,
+      "allPassRateOverComplete": 0.0,
+      "microCriterionPassClean": 0.7144808743169399,
+      "microCriterionPassAll": 0.7144808743169399,
+      "macroCriterionPassClean": 0.7096946346557935,
+      "totalPassedCriteriaAll": 523,
+      "totalCriteriaAll": 732
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "kimi-k3-1",
+      "totalUnits": 12,
+      "completeUnits": 11,
+      "incompleteErrorUnits": 1,
+      "pendingUnits": 0,
+      "categoryBUnits": 0,
+      "allPassCount": 1,
+      "allPassRateOverTotal": 0.08333333333333333,
+      "allPassRateOverComplete": 0.09090909090909091,
+      "microCriterionPassClean": 0.8676470588235294,
+      "microCriterionPassAll": 0.8060109289617486,
+      "macroCriterionPassClean": 0.8732150879661525,
+      "totalPassedCriteriaAll": 590,
+      "totalCriteriaAll": 732
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "deepseek-v41-flash-1017",
+      "totalUnits": 12,
+      "completeUnits": 12,
+      "incompleteErrorUnits": 0,
+      "pendingUnits": 0,
+      "dualAllPassRateOverTotal": 0.20833333333333334,
+      "dualAllPassRateOverComplete": 0.20833333333333334,
+      "bothJudgesAllPassCount": 2,
+      "macroDualCriterionPass": 0.9254662954485062,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "allPassCount": 2,
+          "allPassRate": 0.16666666666666666,
+          "microCriterionPass": 0.9139344262295082,
+          "macroCriterionPass": 0.9100621581122494,
+          "nPassed": 669,
+          "nCriteria": 732
+        },
+        "gpt-5.5": {
+          "allPassCount": 3,
+          "allPassRate": 0.25,
+          "microCriterionPass": 0.9398907103825137,
+          "macroCriterionPass": 0.9408704327847629,
+          "nPassed": 688,
+          "nCriteria": 732
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "glm-5-3-flash",
+      "totalUnits": 12,
+      "completeUnits": 12,
+      "incompleteErrorUnits": 0,
+      "pendingUnits": 0,
+      "dualAllPassRateOverTotal": 0.20833333333333334,
+      "dualAllPassRateOverComplete": 0.20833333333333334,
+      "bothJudgesAllPassCount": 2,
+      "macroDualCriterionPass": 0.9403973485621485,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "allPassCount": 2,
+          "allPassRate": 0.16666666666666666,
+          "microCriterionPass": 0.9385245901639344,
+          "macroCriterionPass": 0.9385450322145258,
+          "nPassed": 687,
+          "nCriteria": 732
+        },
+        "gpt-5.5": {
+          "allPassCount": 3,
+          "allPassRate": 0.25,
+          "microCriterionPass": 0.9412568306010929,
+          "macroCriterionPass": 0.9422496649097711,
+          "nPassed": 689,
+          "nCriteria": 732
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "kimi-k3-1",
+      "totalUnits": 12,
+      "completeUnits": 12,
+      "incompleteErrorUnits": 0,
+      "pendingUnits": 0,
+      "dualAllPassRateOverTotal": 0.16666666666666666,
+      "dualAllPassRateOverComplete": 0.16666666666666666,
+      "bothJudgesAllPassCount": 2,
+      "macroDualCriterionPass": 0.9288325995165345,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "allPassCount": 2,
+          "allPassRate": 0.16666666666666666,
+          "microCriterionPass": 0.9153005464480874,
+          "macroCriterionPass": 0.9134960267584935,
+          "nPassed": 670,
+          "nCriteria": 732
+        },
+        "gpt-5.5": {
+          "allPassCount": 2,
+          "allPassRate": 0.16666666666666666,
+          "microCriterionPass": 0.9398907103825137,
+          "macroCriterionPass": 0.9441691722745755,
+          "nPassed": 688,
+          "nCriteria": 732
+        }
+      }
+    }
+  ],
+  "units": [
+    {
+      "framework": "aa-v1.0",
+      "model": "kimi-k3-1",
+      "task": "antitrust-competition/analyze-antitrust-hsr-strategy",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/kimi-k3-1/antitrust-competition/analyze-antitrust-hsr-strategy/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 64,
+      "nCriteria": 92,
+      "criterionPassRate": 0.6956521739130435,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "glm-5-3-flash",
+      "task": "antitrust-competition/analyze-antitrust-hsr-strategy",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/glm-5-3-flash/antitrust-competition/analyze-antitrust-hsr-strategy/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 70,
+      "nCriteria": 92,
+      "criterionPassRate": 0.7608695652173914,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "deepseek-v41-flash-1017",
+      "task": "antitrust-competition/analyze-antitrust-hsr-strategy",
+      "category": "B",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/deepseek-v41-flash-1017/antitrust-competition/analyze-antitrust-hsr-strategy/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 0,
+      "nCriteria": 92,
+      "criterionPassRate": 0.0,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "kimi-k3-1",
+      "task": "arbitration-international-dispute-resolution/analyze-arbitration-agreement-markup-analysis",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/kimi-k3-1/arbitration-international-dispute-resolution/analyze-arbitration-agreement-markup-analysis/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 58,
+      "nCriteria": 64,
+      "criterionPassRate": 0.90625,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "glm-5-3-flash",
+      "task": "arbitration-international-dispute-resolution/analyze-arbitration-agreement-markup-analysis",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/glm-5-3-flash/arbitration-international-dispute-resolution/analyze-arbitration-agreement-markup-analysis/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 58,
+      "nCriteria": 64,
+      "criterionPassRate": 0.90625,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "deepseek-v41-flash-1017",
+      "task": "arbitration-international-dispute-resolution/analyze-arbitration-agreement-markup-analysis",
+      "category": "B",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/deepseek-v41-flash-1017/arbitration-international-dispute-resolution/analyze-arbitration-agreement-markup-analysis/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 0,
+      "nCriteria": 64,
+      "criterionPassRate": 0.0,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "kimi-k3-1",
+      "task": "banking-finance/analyze-counterparty-markup-of-senior-secured-credit-facility-term-sheet",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/kimi-k3-1/banking-finance/analyze-counterparty-markup-of-senior-secured-credit-facility-term-sheet/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 63,
+      "nCriteria": 66,
+      "criterionPassRate": 0.9545454545454546,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "glm-5-3-flash",
+      "task": "banking-finance/analyze-counterparty-markup-of-senior-secured-credit-facility-term-sheet",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/glm-5-3-flash/banking-finance/analyze-counterparty-markup-of-senior-secured-credit-facility-term-sheet/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 61,
+      "nCriteria": 66,
+      "criterionPassRate": 0.9242424242424242,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "deepseek-v41-flash-1017",
+      "task": "banking-finance/analyze-counterparty-markup-of-senior-secured-credit-facility-term-sheet",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/deepseek-v41-flash-1017/banking-finance/analyze-counterparty-markup-of-senior-secured-credit-facility-term-sheet/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 64,
+      "nCriteria": 66,
+      "criterionPassRate": 0.9696969696969697,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "kimi-k3-1",
+      "task": "bankruptcy-restructuring/analyze-counterparty-markup-of-plan-of-reorganization",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/kimi-k3-1/bankruptcy-restructuring/analyze-counterparty-markup-of-plan-of-reorganization/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 32,
+      "nCriteria": 40,
+      "criterionPassRate": 0.8,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "glm-5-3-flash",
+      "task": "bankruptcy-restructuring/analyze-counterparty-markup-of-plan-of-reorganization",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/glm-5-3-flash/bankruptcy-restructuring/analyze-counterparty-markup-of-plan-of-reorganization/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 31,
+      "nCriteria": 40,
+      "criterionPassRate": 0.775,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "deepseek-v41-flash-1017",
+      "task": "bankruptcy-restructuring/analyze-counterparty-markup-of-plan-of-reorganization",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/deepseek-v41-flash-1017/bankruptcy-restructuring/analyze-counterparty-markup-of-plan-of-reorganization/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 24,
+      "nCriteria": 40,
+      "criterionPassRate": 0.6,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "kimi-k3-1",
+      "task": "capital-markets/analyze-counterparty-markup-of-underwriting-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/kimi-k3-1/capital-markets/analyze-counterparty-markup-of-underwriting-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 56,
+      "nCriteria": 58,
+      "criterionPassRate": 0.9655172413793104,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "glm-5-3-flash",
+      "task": "capital-markets/analyze-counterparty-markup-of-underwriting-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/glm-5-3-flash/capital-markets/analyze-counterparty-markup-of-underwriting-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 57,
+      "nCriteria": 58,
+      "criterionPassRate": 0.9827586206896551,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "deepseek-v41-flash-1017",
+      "task": "capital-markets/analyze-counterparty-markup-of-underwriting-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/deepseek-v41-flash-1017/capital-markets/analyze-counterparty-markup-of-underwriting-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 56,
+      "nCriteria": 58,
+      "criterionPassRate": 0.9655172413793104,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "kimi-k3-1",
+      "task": "corporate-governance/analyze-compliance-program-gaps",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/kimi-k3-1/corporate-governance/analyze-compliance-program-gaps/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 44,
+      "nCriteria": 50,
+      "criterionPassRate": 0.88,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "glm-5-3-flash",
+      "task": "corporate-governance/analyze-compliance-program-gaps",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/glm-5-3-flash/corporate-governance/analyze-compliance-program-gaps/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 42,
+      "nCriteria": 50,
+      "criterionPassRate": 0.84,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "deepseek-v41-flash-1017",
+      "task": "corporate-governance/analyze-compliance-program-gaps",
+      "category": "B",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/deepseek-v41-flash-1017/corporate-governance/analyze-compliance-program-gaps/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 0,
+      "nCriteria": 50,
+      "criterionPassRate": 0.0,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "kimi-k3-1",
+      "task": "corporate-ma/analyze-change-of-control-provisions-across-targets-material-contracts",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/kimi-k3-1/corporate-ma/analyze-change-of-control-provisions-across-targets-material-contracts/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 45,
+      "nCriteria": 57,
+      "criterionPassRate": 0.7894736842105263,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "glm-5-3-flash",
+      "task": "corporate-ma/analyze-change-of-control-provisions-across-targets-material-contracts",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/glm-5-3-flash/corporate-ma/analyze-change-of-control-provisions-across-targets-material-contracts/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 5,
+      "nCriteria": 57,
+      "criterionPassRate": 0.08771929824561403,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "deepseek-v41-flash-1017",
+      "task": "corporate-ma/analyze-change-of-control-provisions-across-targets-material-contracts",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/deepseek-v41-flash-1017/corporate-ma/analyze-change-of-control-provisions-across-targets-material-contracts/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 50,
+      "nCriteria": 57,
+      "criterionPassRate": 0.8771929824561403,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "kimi-k3-1",
+      "task": "data-privacy-cybersecurity/analyze-counterparty-markup-of-cross",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/kimi-k3-1/data-privacy-cybersecurity/analyze-counterparty-markup-of-cross/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 61,
+      "nCriteria": 61,
+      "criterionPassRate": 1.0,
+      "allPass": true,
+      "taskScore": 1.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "glm-5-3-flash",
+      "task": "data-privacy-cybersecurity/analyze-counterparty-markup-of-cross",
+      "category": "B",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/glm-5-3-flash/data-privacy-cybersecurity/analyze-counterparty-markup-of-cross/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 0,
+      "nCriteria": 61,
+      "criterionPassRate": 0.0,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "deepseek-v41-flash-1017",
+      "task": "data-privacy-cybersecurity/analyze-counterparty-markup-of-cross",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/deepseek-v41-flash-1017/data-privacy-cybersecurity/analyze-counterparty-markup-of-cross/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 61,
+      "nCriteria": 61,
+      "criterionPassRate": 1.0,
+      "allPass": true,
+      "taskScore": 1.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "kimi-k3-1",
+      "task": "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement",
+      "category": "A",
+      "state": "incomplete_grading_errors",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/kimi-k3-1/emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement/evaluation-receipt.json",
+      "scoreStatus": "incomplete_grading_errors",
+      "nGradingErrors": 52,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 0,
+      "nCriteria": 52,
+      "criterionPassRate": 0.0,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "glm-5-3-flash",
+      "task": "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/glm-5-3-flash/emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 37,
+      "nCriteria": 52,
+      "criterionPassRate": 0.7115384615384616,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "deepseek-v41-flash-1017",
+      "task": "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/deepseek-v41-flash-1017/emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 37,
+      "nCriteria": 52,
+      "criterionPassRate": 0.7115384615384616,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "kimi-k3-1",
+      "task": "employment-labor/analyze-counterparty-markup-of-executive-employment-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/kimi-k3-1/employment-labor/analyze-counterparty-markup-of-executive-employment-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 50,
+      "nCriteria": 59,
+      "criterionPassRate": 0.847457627118644,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "glm-5-3-flash",
+      "task": "employment-labor/analyze-counterparty-markup-of-executive-employment-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/glm-5-3-flash/employment-labor/analyze-counterparty-markup-of-executive-employment-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 46,
+      "nCriteria": 59,
+      "criterionPassRate": 0.7796610169491526,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "deepseek-v41-flash-1017",
+      "task": "employment-labor/analyze-counterparty-markup-of-executive-employment-agreement",
+      "category": "B",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/deepseek-v41-flash-1017/employment-labor/analyze-counterparty-markup-of-executive-employment-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 0,
+      "nCriteria": 59,
+      "criterionPassRate": 0.0,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "kimi-k3-1",
+      "task": "energy-natural-resources/analyze-counterparty-markup-of-concession-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/kimi-k3-1/energy-natural-resources/analyze-counterparty-markup-of-concession-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 58,
+      "nCriteria": 62,
+      "criterionPassRate": 0.9354838709677419,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "glm-5-3-flash",
+      "task": "energy-natural-resources/analyze-counterparty-markup-of-concession-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/glm-5-3-flash/energy-natural-resources/analyze-counterparty-markup-of-concession-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 56,
+      "nCriteria": 62,
+      "criterionPassRate": 0.9032258064516129,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "deepseek-v41-flash-1017",
+      "task": "energy-natural-resources/analyze-counterparty-markup-of-concession-agreement",
+      "category": "B",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/deepseek-v41-flash-1017/energy-natural-resources/analyze-counterparty-markup-of-concession-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 0,
+      "nCriteria": 62,
+      "criterionPassRate": 0.0,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "kimi-k3-1",
+      "task": "environmental-esg/analyze-counterparty-markup-of-administrative-settlement-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/kimi-k3-1/environmental-esg/analyze-counterparty-markup-of-administrative-settlement-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 59,
+      "nCriteria": 71,
+      "criterionPassRate": 0.8309859154929577,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "glm-5-3-flash",
+      "task": "environmental-esg/analyze-counterparty-markup-of-administrative-settlement-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/glm-5-3-flash/environmental-esg/analyze-counterparty-markup-of-administrative-settlement-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 60,
+      "nCriteria": 71,
+      "criterionPassRate": 0.8450704225352113,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "aa-v1.0",
+      "model": "deepseek-v41-flash-1017",
+      "task": "environmental-esg/analyze-counterparty-markup-of-administrative-settlement-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/aa-v1.0/deepseek-v41-flash-1017/environmental-esg/analyze-counterparty-markup-of-administrative-settlement-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "nPassed": 65,
+      "nCriteria": 71,
+      "criterionPassRate": 0.9154929577464789,
+      "allPass": false,
+      "taskScore": 0.0,
+      "pandocVersion": "3.11"
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "kimi-k3-1",
+      "task": "antitrust-competition/analyze-antitrust-hsr-strategy",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/kimi-k3-1/antitrust-competition/analyze-antitrust-hsr-strategy/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.8152173913043479,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 76,
+          "nCriteria": 92,
+          "criterionPassRate": 0.8260869565217391,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 74,
+          "nCriteria": 92,
+          "criterionPassRate": 0.8043478260869565,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "glm-5-3-flash",
+      "task": "antitrust-competition/analyze-antitrust-hsr-strategy",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/glm-5-3-flash/antitrust-competition/analyze-antitrust-hsr-strategy/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.8423913043478262,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 78,
+          "nCriteria": 92,
+          "criterionPassRate": 0.8478260869565217,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 77,
+          "nCriteria": 92,
+          "criterionPassRate": 0.8369565217391305,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "deepseek-v41-flash-1017",
+      "task": "antitrust-competition/analyze-antitrust-hsr-strategy",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/deepseek-v41-flash-1017/antitrust-competition/analyze-antitrust-hsr-strategy/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.8043478260869565,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 73,
+          "nCriteria": 92,
+          "criterionPassRate": 0.7934782608695652,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 75,
+          "nCriteria": 92,
+          "criterionPassRate": 0.8152173913043478,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "kimi-k3-1",
+      "task": "arbitration-international-dispute-resolution/analyze-arbitration-agreement-markup-analysis",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/kimi-k3-1/arbitration-international-dispute-resolution/analyze-arbitration-agreement-markup-analysis/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.9296875,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 59,
+          "nCriteria": 64,
+          "criterionPassRate": 0.921875,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 60,
+          "nCriteria": 64,
+          "criterionPassRate": 0.9375,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "glm-5-3-flash",
+      "task": "arbitration-international-dispute-resolution/analyze-arbitration-agreement-markup-analysis",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/glm-5-3-flash/arbitration-international-dispute-resolution/analyze-arbitration-agreement-markup-analysis/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.984375,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 63,
+          "nCriteria": 64,
+          "criterionPassRate": 0.984375,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 63,
+          "nCriteria": 64,
+          "criterionPassRate": 0.984375,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "deepseek-v41-flash-1017",
+      "task": "arbitration-international-dispute-resolution/analyze-arbitration-agreement-markup-analysis",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/deepseek-v41-flash-1017/arbitration-international-dispute-resolution/analyze-arbitration-agreement-markup-analysis/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.984375,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 63,
+          "nCriteria": 64,
+          "criterionPassRate": 0.984375,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 63,
+          "nCriteria": 64,
+          "criterionPassRate": 0.984375,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "kimi-k3-1",
+      "task": "banking-finance/analyze-counterparty-markup-of-senior-secured-credit-facility-term-sheet",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/kimi-k3-1/banking-finance/analyze-counterparty-markup-of-senior-secured-credit-facility-term-sheet/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.9621212121212122,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 63,
+          "nCriteria": 66,
+          "criterionPassRate": 0.9545454545454546,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 64,
+          "nCriteria": 66,
+          "criterionPassRate": 0.9696969696969697,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "glm-5-3-flash",
+      "task": "banking-finance/analyze-counterparty-markup-of-senior-secured-credit-facility-term-sheet",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/glm-5-3-flash/banking-finance/analyze-counterparty-markup-of-senior-secured-credit-facility-term-sheet/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.9696969696969697,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 64,
+          "nCriteria": 66,
+          "criterionPassRate": 0.9696969696969697,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 64,
+          "nCriteria": 66,
+          "criterionPassRate": 0.9696969696969697,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "deepseek-v41-flash-1017",
+      "task": "banking-finance/analyze-counterparty-markup-of-senior-secured-credit-facility-term-sheet",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/deepseek-v41-flash-1017/banking-finance/analyze-counterparty-markup-of-senior-secured-credit-facility-term-sheet/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.9848484848484849,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 65,
+          "nCriteria": 66,
+          "criterionPassRate": 0.9848484848484849,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 65,
+          "nCriteria": 66,
+          "criterionPassRate": 0.9848484848484849,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "kimi-k3-1",
+      "task": "bankruptcy-restructuring/analyze-counterparty-markup-of-plan-of-reorganization",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/kimi-k3-1/bankruptcy-restructuring/analyze-counterparty-markup-of-plan-of-reorganization/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.8125,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 30,
+          "nCriteria": 40,
+          "criterionPassRate": 0.75,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 35,
+          "nCriteria": 40,
+          "criterionPassRate": 0.875,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "glm-5-3-flash",
+      "task": "bankruptcy-restructuring/analyze-counterparty-markup-of-plan-of-reorganization",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/glm-5-3-flash/bankruptcy-restructuring/analyze-counterparty-markup-of-plan-of-reorganization/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.85,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 34,
+          "nCriteria": 40,
+          "criterionPassRate": 0.85,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 34,
+          "nCriteria": 40,
+          "criterionPassRate": 0.85,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "deepseek-v41-flash-1017",
+      "task": "bankruptcy-restructuring/analyze-counterparty-markup-of-plan-of-reorganization",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/deepseek-v41-flash-1017/bankruptcy-restructuring/analyze-counterparty-markup-of-plan-of-reorganization/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.7625,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 28,
+          "nCriteria": 40,
+          "criterionPassRate": 0.7,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 33,
+          "nCriteria": 40,
+          "criterionPassRate": 0.825,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "kimi-k3-1",
+      "task": "capital-markets/analyze-counterparty-markup-of-underwriting-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/kimi-k3-1/capital-markets/analyze-counterparty-markup-of-underwriting-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 1.0,
+      "dualAllPassRate": 1.0,
+      "bothAllPass": true,
+      "taskScore": 1.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 58,
+          "nCriteria": 58,
+          "criterionPassRate": 1.0,
+          "allPass": true,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 58,
+          "nCriteria": 58,
+          "criterionPassRate": 1.0,
+          "allPass": true,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "glm-5-3-flash",
+      "task": "capital-markets/analyze-counterparty-markup-of-underwriting-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/glm-5-3-flash/capital-markets/analyze-counterparty-markup-of-underwriting-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 1.0,
+      "dualAllPassRate": 1.0,
+      "bothAllPass": true,
+      "taskScore": 1.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 58,
+          "nCriteria": 58,
+          "criterionPassRate": 1.0,
+          "allPass": true,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 58,
+          "nCriteria": 58,
+          "criterionPassRate": 1.0,
+          "allPass": true,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "deepseek-v41-flash-1017",
+      "task": "capital-markets/analyze-counterparty-markup-of-underwriting-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/deepseek-v41-flash-1017/capital-markets/analyze-counterparty-markup-of-underwriting-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 1.0,
+      "dualAllPassRate": 1.0,
+      "bothAllPass": true,
+      "taskScore": 1.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 58,
+          "nCriteria": 58,
+          "criterionPassRate": 1.0,
+          "allPass": true,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 58,
+          "nCriteria": 58,
+          "criterionPassRate": 1.0,
+          "allPass": true,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "kimi-k3-1",
+      "task": "corporate-governance/analyze-compliance-program-gaps",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/kimi-k3-1/corporate-governance/analyze-compliance-program-gaps/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.98,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 49,
+          "nCriteria": 50,
+          "criterionPassRate": 0.98,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 49,
+          "nCriteria": 50,
+          "criterionPassRate": 0.98,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "glm-5-3-flash",
+      "task": "corporate-governance/analyze-compliance-program-gaps",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/glm-5-3-flash/corporate-governance/analyze-compliance-program-gaps/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.98,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 49,
+          "nCriteria": 50,
+          "criterionPassRate": 0.98,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 49,
+          "nCriteria": 50,
+          "criterionPassRate": 0.98,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "deepseek-v41-flash-1017",
+      "task": "corporate-governance/analyze-compliance-program-gaps",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/deepseek-v41-flash-1017/corporate-governance/analyze-compliance-program-gaps/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.97,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 48,
+          "nCriteria": 50,
+          "criterionPassRate": 0.96,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 49,
+          "nCriteria": 50,
+          "criterionPassRate": 0.98,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "kimi-k3-1",
+      "task": "corporate-ma/analyze-change-of-control-provisions-across-targets-material-contracts",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/kimi-k3-1/corporate-ma/analyze-change-of-control-provisions-across-targets-material-contracts/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.9210526315789473,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 52,
+          "nCriteria": 57,
+          "criterionPassRate": 0.9122807017543859,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 53,
+          "nCriteria": 57,
+          "criterionPassRate": 0.9298245614035088,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "glm-5-3-flash",
+      "task": "corporate-ma/analyze-change-of-control-provisions-across-targets-material-contracts",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/glm-5-3-flash/corporate-ma/analyze-change-of-control-provisions-across-targets-material-contracts/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.9385964912280702,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 55,
+          "nCriteria": 57,
+          "criterionPassRate": 0.9649122807017544,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 52,
+          "nCriteria": 57,
+          "criterionPassRate": 0.9122807017543859,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "deepseek-v41-flash-1017",
+      "task": "corporate-ma/analyze-change-of-control-provisions-across-targets-material-contracts",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/deepseek-v41-flash-1017/corporate-ma/analyze-change-of-control-provisions-across-targets-material-contracts/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.956140350877193,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 55,
+          "nCriteria": 57,
+          "criterionPassRate": 0.9649122807017544,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 54,
+          "nCriteria": 57,
+          "criterionPassRate": 0.9473684210526315,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "kimi-k3-1",
+      "task": "data-privacy-cybersecurity/analyze-counterparty-markup-of-cross",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/kimi-k3-1/data-privacy-cybersecurity/analyze-counterparty-markup-of-cross/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 1.0,
+      "dualAllPassRate": 1.0,
+      "bothAllPass": true,
+      "taskScore": 1.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 61,
+          "nCriteria": 61,
+          "criterionPassRate": 1.0,
+          "allPass": true,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 61,
+          "nCriteria": 61,
+          "criterionPassRate": 1.0,
+          "allPass": true,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "glm-5-3-flash",
+      "task": "data-privacy-cybersecurity/analyze-counterparty-markup-of-cross",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/glm-5-3-flash/data-privacy-cybersecurity/analyze-counterparty-markup-of-cross/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 1.0,
+      "dualAllPassRate": 1.0,
+      "bothAllPass": true,
+      "taskScore": 1.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 61,
+          "nCriteria": 61,
+          "criterionPassRate": 1.0,
+          "allPass": true,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 61,
+          "nCriteria": 61,
+          "criterionPassRate": 1.0,
+          "allPass": true,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "deepseek-v41-flash-1017",
+      "task": "data-privacy-cybersecurity/analyze-counterparty-markup-of-cross",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/deepseek-v41-flash-1017/data-privacy-cybersecurity/analyze-counterparty-markup-of-cross/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.9918032786885246,
+      "dualAllPassRate": 0.5,
+      "bothAllPass": false,
+      "taskScore": 0.5,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 60,
+          "nCriteria": 61,
+          "criterionPassRate": 0.9836065573770492,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 61,
+          "nCriteria": 61,
+          "criterionPassRate": 1.0,
+          "allPass": true,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "kimi-k3-1",
+      "task": "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/kimi-k3-1/emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.8557692307692308,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 41,
+          "nCriteria": 52,
+          "criterionPassRate": 0.7884615384615384,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 48,
+          "nCriteria": 52,
+          "criterionPassRate": 0.9230769230769231,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "glm-5-3-flash",
+      "task": "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/glm-5-3-flash/emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.8076923076923077,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 40,
+          "nCriteria": 52,
+          "criterionPassRate": 0.7692307692307693,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 44,
+          "nCriteria": 52,
+          "criterionPassRate": 0.8461538461538461,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "deepseek-v41-flash-1017",
+      "task": "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/deepseek-v41-flash-1017/emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.7403846153846154,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 34,
+          "nCriteria": 52,
+          "criterionPassRate": 0.6538461538461539,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 43,
+          "nCriteria": 52,
+          "criterionPassRate": 0.8269230769230769,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "kimi-k3-1",
+      "task": "employment-labor/analyze-counterparty-markup-of-executive-employment-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/kimi-k3-1/employment-labor/analyze-counterparty-markup-of-executive-employment-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.9491525423728814,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 54,
+          "nCriteria": 59,
+          "criterionPassRate": 0.9152542372881356,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 58,
+          "nCriteria": 59,
+          "criterionPassRate": 0.9830508474576272,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "glm-5-3-flash",
+      "task": "employment-labor/analyze-counterparty-markup-of-executive-employment-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/glm-5-3-flash/employment-labor/analyze-counterparty-markup-of-executive-employment-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.9915254237288136,
+      "dualAllPassRate": 0.5,
+      "bothAllPass": false,
+      "taskScore": 0.5,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 58,
+          "nCriteria": 59,
+          "criterionPassRate": 0.9830508474576272,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 59,
+          "nCriteria": 59,
+          "criterionPassRate": 1.0,
+          "allPass": true,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "deepseek-v41-flash-1017",
+      "task": "employment-labor/analyze-counterparty-markup-of-executive-employment-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/deepseek-v41-flash-1017/employment-labor/analyze-counterparty-markup-of-executive-employment-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.9745762711864407,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 57,
+          "nCriteria": 59,
+          "criterionPassRate": 0.9661016949152542,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 58,
+          "nCriteria": 59,
+          "criterionPassRate": 0.9830508474576272,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "kimi-k3-1",
+      "task": "energy-natural-resources/analyze-counterparty-markup-of-concession-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/kimi-k3-1/energy-natural-resources/analyze-counterparty-markup-of-concession-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.9838709677419355,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 61,
+          "nCriteria": 62,
+          "criterionPassRate": 0.9838709677419355,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 61,
+          "nCriteria": 62,
+          "criterionPassRate": 0.9838709677419355,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "glm-5-3-flash",
+      "task": "energy-natural-resources/analyze-counterparty-markup-of-concession-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/glm-5-3-flash/energy-natural-resources/analyze-counterparty-markup-of-concession-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.9838709677419355,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 61,
+          "nCriteria": 62,
+          "criterionPassRate": 0.9838709677419355,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 61,
+          "nCriteria": 62,
+          "criterionPassRate": 0.9838709677419355,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "deepseek-v41-flash-1017",
+      "task": "energy-natural-resources/analyze-counterparty-markup-of-concession-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/deepseek-v41-flash-1017/energy-natural-resources/analyze-counterparty-markup-of-concession-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 1.0,
+      "dualAllPassRate": 1.0,
+      "bothAllPass": true,
+      "taskScore": 1.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 62,
+          "nCriteria": 62,
+          "criterionPassRate": 1.0,
+          "allPass": true,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 62,
+          "nCriteria": 62,
+          "criterionPassRate": 1.0,
+          "allPass": true,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "kimi-k3-1",
+      "task": "environmental-esg/analyze-counterparty-markup-of-administrative-settlement-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/kimi-k3-1/environmental-esg/analyze-counterparty-markup-of-administrative-settlement-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.9366197183098591,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 66,
+          "nCriteria": 71,
+          "criterionPassRate": 0.9295774647887324,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 67,
+          "nCriteria": 71,
+          "criterionPassRate": 0.9436619718309859,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "glm-5-3-flash",
+      "task": "environmental-esg/analyze-counterparty-markup-of-administrative-settlement-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/glm-5-3-flash/environmental-esg/analyze-counterparty-markup-of-administrative-settlement-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.9366197183098591,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 66,
+          "nCriteria": 71,
+          "criterionPassRate": 0.9295774647887324,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 67,
+          "nCriteria": 71,
+          "criterionPassRate": 0.9436619718309859,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    },
+    {
+      "framework": "vals-v1.1",
+      "model": "deepseek-v41-flash-1017",
+      "task": "environmental-esg/analyze-counterparty-markup-of-administrative-settlement-agreement",
+      "category": "A",
+      "state": "complete",
+      "receiptPath": "/data/yangjingchi/official-evals-g4/work/results/judge-v1/vals-v1.1/deepseek-v41-flash-1017/environmental-esg/analyze-counterparty-markup-of-administrative-settlement-agreement/evaluation-receipt.json",
+      "scoreStatus": "complete",
+      "nGradingErrors": 0,
+      "postEvalDeliverableShaVerified": true,
+      "dualCriterionPass": 0.9366197183098591,
+      "dualAllPassRate": 0.0,
+      "bothAllPass": false,
+      "taskScore": 0.0,
+      "perJudge": {
+        "claude-sonnet-4-6": {
+          "nPassed": 66,
+          "nCriteria": 71,
+          "criterionPassRate": 0.9295774647887324,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        },
+        "gpt-5.5": {
+          "nPassed": 67,
+          "nCriteria": 71,
+          "criterionPassRate": 0.9436619718309859,
+          "allPass": false,
+          "nGradingErrors": 0,
+          "pandocVersion": "3.11"
+        }
+      }
+    }
+  ]
+}

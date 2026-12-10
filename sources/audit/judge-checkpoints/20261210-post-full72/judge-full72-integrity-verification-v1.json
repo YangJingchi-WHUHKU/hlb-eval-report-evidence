@@ -1,0 +1,16 @@
+{
+  "schema": "judge-full72-integrity-verification-v1",
+  "checkedUnits": 72,
+  "checkedDeliverables": 71,
+  "shaMismatches": [],
+  "scoreMismatches": [],
+  "traceMissing": [],
+  "gptEffortViolations": [],
+  "pandocVersionsObserved": [
+    "3.11"
+  ],
+  "summaryCompleteUnits": 71,
+  "summaryIncompleteErrorUnits": 1,
+  "summaryPendingUnits": 0,
+  "pass": true
+}

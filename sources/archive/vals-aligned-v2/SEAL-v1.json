@@ -1,0 +1,160 @@
+{
+ "schema": "vals-aligned-v2-seal-v1",
+ "at": "2026-12-09T19:10:38.590634+00:00",
+ "profileId": "vals-aligned-v2",
+ "purpose": "Freeze the VALS 1.1 execution-environment setup, its code repairs, supporting evidence, and the experiment log, so later drift is detectable.",
+ "scope": "Execution environment only. Judge disabled. No legal score, no rubric pass rate, no model ranking.",
+ "verificationState": {
+  "deterministic": [
+   "first-request guard (match passes and clears, tamper raises)",
+   "recovery requestBody check across four row shapes",
+   "result cap truncation path",
+   "deliverable validation with positive and negative controls",
+   "sandbox pandoc 3.11"
+  ],
+  "liveRunConfirmed": [
+   "v2 profile load and guards",
+   "sandbox start",
+   "image digest 13aaf4d0",
+   "network=none / documents read-only / output writable / timeout",
+   "judgeRequestsSent=0",
+   "checkpoint writes (10 in one run)",
+   "SIGKILL parent leaving checkpoint 0001 + parent_next_wire.json"
+  ],
+  "notConfirmedLive": [
+   "completion to finish_tool in this session's live runs (blocked on a long generation at the public endpoint; finish path is unchanged code and is covered by the 35 historical receipts)"
+  ]
+ },
+ "files": [
+  {
+   "path": "EXPERIMENT_LOG_2026-12-09.md",
+   "bytes": 14103,
+   "sha256": "5b62240b8f9a35aed5baea39c12ab7fb9a03526eee35db01fc814743d5fdd952"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4305,
+   "sha256": "6ad7748518adf00369a0d7dbf7765bb22b9b48d2b81d61383fe07a50b092fb1c"
+  },
+  {
+   "path": "pandoc-probe-v1/pandoc-version.log",
+   "bytes": 134,
+   "sha256": "9933c7c60ca7fda2a12189128d21d015f29663a94b9ac1899b6ee85ea5e801f2"
+  },
+  {
+   "path": "pandoc-probe-v1/receipt.json",
+   "bytes": 1087,
+   "sha256": "d5b40b0a3c128886820f1603f350ea5e7baee5fbb0cc546e8e4100f36cf75e98"
+  },
+  {
+   "path": "probes/receipt_error_scan_v1.py",
+   "bytes": 1036,
+   "sha256": "679658442c00cf6d8c1ae8bef040c7b7ce2a8ce72c6d74800c1b63200476f2ff"
+  },
+  {
+   "path": "probes/trunc_scan_v1.py",
+   "bytes": 1497,
+   "sha256": "4851c4825fc053baf08a6f77f2d7c1bbe6ff74c4327563e7b8f9552e9ca440b5"
+  },
+  {
+   "path": "scripts/byte_snapshot.py",
+   "bytes": 1728,
+   "sha256": "bf39a6f640613903c2da803ac4083335c7fe905ee08439d4df0b9d70249184dd"
+  },
+  {
+   "path": "scripts/docker_podman_compat.py",
+   "bytes": 1331,
+   "sha256": "7ec4ceb37a35067786a271dc19b822fb71cec9842770540ac4273f0cbad71ecf"
+  },
+  {
+   "path": "scripts/evidence_contract.py",
+   "bytes": 9879,
+   "sha256": "fcb4811c6b92ec48140187a1ce80366e7a1ff748868989b49227544301511881"
+  },
+  {
+   "path": "scripts/harness_checkpoint.py",
+   "bytes": 13380,
+   "sha256": "b074b35d20d061f2741103462db1c8e740c169bc503a2d1095b91fcc9eb4aa53"
+  },
+  {
+   "path": "scripts/hlab_compaction.py",
+   "bytes": 2934,
+   "sha256": "ca713ac2842cf67cad3b9984322e866c929198b3f2e179647e86b481c674573b"
+  },
+  {
+   "path": "scripts/hlab_execution.py",
+   "bytes": 10040,
+   "sha256": "939f52456e546db3428960f83de26ee78d6dc7b59719824f4b1a3c8ef905891e"
+  },
+  {
+   "path": "scripts/hlab_model_library.py",
+   "bytes": 18745,
+   "sha256": "32db63ff4f22dcaa89a7f735c6a1c513e9a9f7923b6d8bd1213e07f5eb3b8079"
+  },
+  {
+   "path": "scripts/hlab_observation.py",
+   "bytes": 3333,
+   "sha256": "3313ee517d91b41e75a19f8be9609c824fc609e0fcaadbae1a8a9520c894bb54"
+  },
+  {
+   "path": "scripts/lab_exec_channel.py",
+   "bytes": 2070,
+   "sha256": "684aeb51be56911c8b8070815e6e562304339c06ca3ee9d13a35b759a9f2bea0"
+  },
+  {
+   "path": "scripts/request_trace.py",
+   "bytes": 15797,
+   "sha256": "176c53b7baf61b888165cf39c140e125c68b9556ac104bf0192ab79606061c1a"
+  },
+  {
+   "path": "scripts/resume_assets.py",
+   "bytes": 14714,
+   "sha256": "52f302dc557f0a6c6787bdabc34a5374d8725f6913a31762b2391f294570b280"
+  },
+  {
+   "path": "scripts/run_control_cell.sh",
+   "bytes": 1365,
+   "sha256": "1a68eefb9a9f464d1a6bbcbb9f9f58a807beef5348959d517a34b49161a2cbce"
+  },
+  {
+   "path": "scripts/run_recovery_verify.sh",
+   "bytes": 1287,
+   "sha256": "646ca7f379384a237ba63623ca88ea20c2b8fc346c97371937c30a14798341cc"
+  },
+  {
+   "path": "scripts/run_vals_smoke.py",
+   "bytes": 17831,
+   "sha256": "9fb6c574efd64d8f02c018d42f8e8c494965c93420824fa44405ba13d918ae97"
+  },
+  {
+   "path": "truncation-impact-v1.md",
+   "bytes": 7423,
+   "sha256": "6192b391180953d3c7a767b28d73006dccfe021d2996c601d539af63b67ef80e"
+  },
+  {
+   "path": "vals-1.4-public-v1.before-alignment.json",
+   "bytes": 1519,
+   "sha256": "86238c63f9bf950ede0691a8dbc627fa56c36a9f53d9093ad07fc1e66c98566a"
+  },
+  {
+   "path": "vals-aligned-v2-finishprobe.json",
+   "bytes": 5680,
+   "sha256": "08aebf2d83a62ca560dd1adbb818f6d5e11e09f0ef5ef996a1e7706f03b8c0b0"
+  },
+  {
+   "path": "vals-aligned-v2-verification-v1.json",
+   "bytes": 2018,
+   "sha256": "a1a3888f9372256a8e523c508d8de0a17c09d1a0e47a12d7ad01d3378096cacb"
+  },
+  {
+   "path": "vals-aligned-v2.json",
+   "bytes": 5462,
+   "sha256": "e616d0cd8a25e82d72fa02ea7f9abe993f01bf6ccf5a1190e2e2bbc11780971c"
+  },
+  {
+   "path": "vals-setup-alignment-v1.md",
+   "bytes": 8057,
+   "sha256": "95e3e156a17208a8e9a6743931a7f0c088251dfe5f670da93f0487112bd29606"
+  }
+ ]
+}

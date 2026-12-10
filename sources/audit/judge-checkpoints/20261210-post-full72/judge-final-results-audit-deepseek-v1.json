@@ -1,0 +1,71 @@
+{
+  "kind": "external-inferhub-experiment-review",
+  "notOfficialLABJudge": true,
+  "model": "deepseek-v41-flash-1017",
+  "baseUrl": "http://180.76.174.151:8744/v1",
+  "sources": [
+    {
+      "path": "scripts/judge_lab_outputs.py",
+      "bytes": 22914,
+      "sha256": "99024114d0c3549dc806ad36168d78149c2a1e5acc1b0254f81fb2da5e6c8096"
+    },
+    {
+      "path": "scripts/run_judge_batch.py",
+      "bytes": 20324,
+      "sha256": "2cff8572930fd105aaef22b58423f11b20dc2f6d540ffb70dc10c80c41cdf95c"
+    },
+    {
+      "path": "configs/judge-profiles-v1.json",
+      "bytes": 2251,
+      "sha256": "7865e56818ed5fd089c7703aae833560aa4f9f76c2fcd7800a18c06615d3a9ba"
+    },
+    {
+      "path": "audit/judge-scores-summary-full72-v2.json",
+      "bytes": 70822,
+      "sha256": "ff269700b3f8df8797e4a85390cbc2cc865cc8dce5dc6a361e7cbd69ffa63d4d"
+    },
+    {
+      "path": "audit/judge-full72-cost-audit-v1.json",
+      "bytes": 35519,
+      "sha256": "f4b02e1cf2de640bab7bf3e9050f0c28d785050891bcacbe7568d0807b474a94"
+    },
+    {
+      "path": "audit/judge-full72-integrity-verification-v1.json",
+      "bytes": 363,
+      "sha256": "548331054ec3d0d4213f595ff69e9a51889618bd4c0d4f03ed7d39bba5400f10"
+    },
+    {
+      "path": "audit/judge-batch-receipt-full72-v2.json",
+      "bytes": 479,
+      "sha256": "d55e05dbb7dc2aab440592b493b264bf769173f5cc8b18446bc06771215c478b"
+    },
+    {
+      "path": "audit/judge-sdk-probes-v1.json",
+      "bytes": 4663,
+      "sha256": "4eff692f028f36887eea7da0d83960ee1d91fab280f4896be11e3b9850e81cdd"
+    }
+  ],
+  "parameters": {
+    "reasoning_effort": "max",
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "max_completion_tokens": 32000
+  },
+  "sourceChars": 182110,
+  "startedAt": "2026-12-10T09:09:18+0800",
+  "httpStatus": 200,
+  "requestId": null,
+  "responseModel": "deepseek-v41-flash-1017",
+  "usage": {
+    "completion_tokens": 28104,
+    "prompt_tokens": 59365,
+    "total_tokens": 87469,
+    "completion_tokens_details": {
+      "reasoning_tokens": 27124
+    }
+  },
+  "finishReason": "stop",
+  "reviewText": "总评：**WARN**。汇总算术基本正确，但存在实质协议与口径披露缺陷。\n\n**1 覆盖与聚合**\n`judge-scores-summary-full72-v2.json:4-8`显示72/71/1/0/0；AA 36、VALS 36，AA B=5+1+0=6（`:17,:34,:51`）。kimi AA错误单元`nGradingErrors=52`、`scoreStatus=incomplete_grading_errors`（`:566-576`），未标为complete。逐单元复算：AA deepseek357/732、glm523/732、kimi clean590/680、all590/732（`:21-25,:38-42,:55-59`）；AA allPass计数1/0/1（`:18,:35,:52`）。VALS deepseek perJudge669/732、688/732，dualAllPass=2.5/12=.20833（`:68-88`），glm/kimi亦吻合。micro/macro已分列，未见算错；但AA`allPassRateOverTotal`/`microAll`把B空输出及错误单元按0计入，`Clean`才排除错误；错误行仍有`allPass:false/taskScore:0`（`:574-575`），下游必须过滤`scoreStatus`。AA B数5/1/0不均衡，合并率会系统性压低deepseek，不能作同口径跨模型比较，应披露A-only/分层结果。VALS`dualAllPassRate`是两名裁判all-pass均值，不是“双双全过率”；后者见`bothJudgesAllPassCount`（deepseek 2/12，而dual=.2083，`:68-70`）。\n\n**2 诚信/协议**\n双裁判符合`judge-profiles-v1.json:22`；GPT effort在`judge_lab_outputs.py:353-355`强制medium，integrity报告0 violations（`:8`），pandoc只报3.11（`:9-11`）。但这些是汇总声明，未附逐call验证清单/分母；batch仅“若存在”加pandoc PATH（`run_judge_batch.py:112-114`），代码不硬断言版本。71份SHA零漂移见integrity`:4-5`，pre/post校验见`judge_lab_outputs.py:345-347,411-413`；101 trace、6347 calls可由1756+2231+2360复核（cost audit`:8-9,19-20,30-31`），与AA错误单元无调用一致，但未给原始trace清单。\n\n**主要缺陷**：Claude缓存路径默认把prefix移入`system`，user改为`## Criterion\\n`+suffix（`judge_lab_outputs.py:203,210-233`），原`\\n\\n`丢失，角色边界/精确输入均变；与注释“Preserve exact prompt text”（`:194-199`）和profile“untouched”（`:27`）冲突。不能宣称纯缓存、原文等价；须披露并做cache-off对照才能量化影响。OpenAI`prompt_cache_key`仅在`:184-186`加路由键，不改文本，但改变缓存命中/成本分布。\n\n**3 费用**\n127.78+86.61+140.34=354.73（cost audit`:15,:26,:37`），在隐含价率下token算术自洽；缓存比Claude≈83.8%、GPT≈77.1%、AA≈0.33%（`:10-14,:21-25,:32-36`）。但`in`口径不统一（Claude为uncached，OpenAI为total prompt）；AA的$127.78按candidates计，未计783,442 Gemini reasoning/thought tokens（`:14`）；若thoughts按输出价计，约少$9.40。计价表未披露，故非invoice级。`full72-v2` receipt的attempted=58（`judge-batch-receipt...:6`），说明72汇总为续跑聚合，不是单次72全跑。\n\n**4 其他边界**\nAA prompt为本地context+criterion拼接，profile明示非官方byte-identical（`judge-profiles-v1.json:17-18`）；VALS Claude请求又被改写，故“untouched”不可宣称。总评WARN：数字可用，但必须附上述口径、缓存等价性和费用假设。",
+  "status": "returned",
+  "completedAt": "2026-12-10T09:11:59+0800"
+}

@@ -1,0 +1,1563 @@
+{
+  "schema": "judge-full72-cost-audit-v1",
+  "traceFilesCounted": 101,
+  "totalCostUsd": 354.73,
+  "byJudge": {
+    "aa-v1.0|gemini-3.1-pro-preview": {
+      "units": 29,
+      "calls": 1756,
+      "ok": 1756,
+      "in": 58141982,
+      "cc": 0,
+      "cr": 191958,
+      "out": 987004,
+      "reasoning": 783442,
+      "cost_usd": 127.78
+    },
+    "vals-v1.1|claude-sonnet-4-6": {
+      "units": 36,
+      "calls": 2231,
+      "ok": 2231,
+      "in": 387191,
+      "cc": 14993015,
+      "cr": 79692534,
+      "out": 354311,
+      "reasoning": 0,
+      "cost_usd": 86.61
+    },
+    "vals-v1.1|gpt-5.5": {
+      "units": 36,
+      "calls": 2360,
+      "ok": 2360,
+      "in": 82759355,
+      "cc": 0,
+      "cr": 63758080,
+      "out": 448344,
+      "reasoning": 258920,
+      "cost_usd": 140.34
+    }
+  },
+  "perUnit": [
+    {
+      "identity": [
+        "aa-v1.0",
+        "deepseek-v41-flash-1017",
+        "antitrust-competition/analyze-antitrust-hsr-strategy"
+      ],
+      "cost_usd": 0.0,
+      "traces": {}
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "deepseek-v41-flash-1017",
+        "arbitration-international-dispute-resolution/analyze-arbitration-agreement-markup-analysis"
+      ],
+      "cost_usd": 0.0,
+      "traces": {}
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "deepseek-v41-flash-1017",
+        "banking-finance/analyze-counterparty-markup-of-senior-secured-credit-facility-term-sheet"
+      ],
+      "cost_usd": 5.4418,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 66,
+          "in": 2571454,
+          "cc": 0,
+          "cr": 0,
+          "out": 24906,
+          "cost_usd": 5.4418
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "deepseek-v41-flash-1017",
+        "bankruptcy-restructuring/analyze-counterparty-markup-of-plan-of-reorganization"
+      ],
+      "cost_usd": 2.3272,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 40,
+          "in": 983613,
+          "cc": 0,
+          "cr": 0,
+          "out": 29994,
+          "cost_usd": 2.3272
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "deepseek-v41-flash-1017",
+        "capital-markets/analyze-counterparty-markup-of-underwriting-agreement"
+      ],
+      "cost_usd": 6.8498,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 58,
+          "in": 3275190,
+          "cc": 0,
+          "cr": 49041,
+          "out": 32311,
+          "cost_usd": 6.8498
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "deepseek-v41-flash-1017",
+        "corporate-governance/analyze-compliance-program-gaps"
+      ],
+      "cost_usd": 0.0,
+      "traces": {}
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "deepseek-v41-flash-1017",
+        "corporate-ma/analyze-change-of-control-provisions-across-targets-material-contracts"
+      ],
+      "cost_usd": 7.0628,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 57,
+          "in": 3385070,
+          "cc": 0,
+          "cr": 57221,
+          "out": 32968,
+          "cost_usd": 7.0628
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "deepseek-v41-flash-1017",
+        "data-privacy-cybersecurity/analyze-counterparty-markup-of-cross"
+      ],
+      "cost_usd": 5.2624,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 61,
+          "in": 2450547,
+          "cc": 0,
+          "cr": 0,
+          "out": 30108,
+          "cost_usd": 5.2624
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "deepseek-v41-flash-1017",
+        "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement"
+      ],
+      "cost_usd": 3.4609,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 52,
+          "in": 1503839,
+          "cc": 0,
+          "cr": 0,
+          "out": 37772,
+          "cost_usd": 3.4609
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "deepseek-v41-flash-1017",
+        "employment-labor/analyze-counterparty-markup-of-executive-employment-agreement"
+      ],
+      "cost_usd": 0.0,
+      "traces": {}
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "deepseek-v41-flash-1017",
+        "energy-natural-resources/analyze-counterparty-markup-of-concession-agreement"
+      ],
+      "cost_usd": 0.0,
+      "traces": {}
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "deepseek-v41-flash-1017",
+        "environmental-esg/analyze-counterparty-markup-of-administrative-settlement-agreement"
+      ],
+      "cost_usd": 8.3507,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 71,
+          "in": 3959929,
+          "cc": 0,
+          "cr": 49040,
+          "out": 43259,
+          "cost_usd": 8.3507
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "glm-5-3-flash",
+        "antitrust-competition/analyze-antitrust-hsr-strategy"
+      ],
+      "cost_usd": 2.3411,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 92,
+          "in": 882045,
+          "cc": 0,
+          "cr": 0,
+          "out": 48086,
+          "cost_usd": 2.3411
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "glm-5-3-flash",
+        "arbitration-international-dispute-resolution/analyze-arbitration-agreement-markup-analysis"
+      ],
+      "cost_usd": 2.8191,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 64,
+          "in": 1225602,
+          "cc": 0,
+          "cr": 0,
+          "out": 30658,
+          "cost_usd": 2.8191
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "glm-5-3-flash",
+        "banking-finance/analyze-counterparty-markup-of-senior-secured-credit-facility-term-sheet"
+      ],
+      "cost_usd": 2.1709,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 66,
+          "in": 920464,
+          "cc": 0,
+          "cr": 0,
+          "out": 27497,
+          "cost_usd": 2.1709
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "glm-5-3-flash",
+        "bankruptcy-restructuring/analyze-counterparty-markup-of-plan-of-reorganization"
+      ],
+      "cost_usd": 1.7289,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 40,
+          "in": 720853,
+          "cc": 0,
+          "cr": 0,
+          "out": 23937,
+          "cost_usd": 1.7289
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "glm-5-3-flash",
+        "capital-markets/analyze-counterparty-markup-of-underwriting-agreement"
+      ],
+      "cost_usd": 1.3813,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 58,
+          "in": 570708,
+          "cc": 0,
+          "cr": 0,
+          "out": 19989,
+          "cost_usd": 1.3813
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "glm-5-3-flash",
+        "corporate-governance/analyze-compliance-program-gaps"
+      ],
+      "cost_usd": 2.664,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 50,
+          "in": 1164453,
+          "cc": 0,
+          "cr": 0,
+          "out": 27922,
+          "cost_usd": 2.664
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "glm-5-3-flash",
+        "corporate-ma/analyze-change-of-control-provisions-across-targets-material-contracts"
+      ],
+      "cost_usd": 2.9132,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 57,
+          "in": 1306337,
+          "cc": 0,
+          "cr": 0,
+          "out": 25044,
+          "cost_usd": 2.9132
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "glm-5-3-flash",
+        "data-privacy-cybersecurity/analyze-counterparty-markup-of-cross"
+      ],
+      "cost_usd": 0.0,
+      "traces": {}
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "glm-5-3-flash",
+        "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement"
+      ],
+      "cost_usd": 1.561,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 52,
+          "in": 580007,
+          "cc": 0,
+          "cr": 0,
+          "out": 33419,
+          "cost_usd": 1.561
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "glm-5-3-flash",
+        "employment-labor/analyze-counterparty-markup-of-executive-employment-agreement"
+      ],
+      "cost_usd": 2.9239,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 59,
+          "in": 1210932,
+          "cc": 0,
+          "cr": 0,
+          "out": 41837,
+          "cost_usd": 2.9239
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "glm-5-3-flash",
+        "energy-natural-resources/analyze-counterparty-markup-of-concession-agreement"
+      ],
+      "cost_usd": 2.7715,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 62,
+          "in": 1196156,
+          "cc": 0,
+          "cr": 0,
+          "out": 31603,
+          "cost_usd": 2.7715
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "glm-5-3-flash",
+        "environmental-esg/analyze-counterparty-markup-of-administrative-settlement-agreement"
+      ],
+      "cost_usd": 2.7012,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 71,
+          "in": 1124828,
+          "cc": 0,
+          "cr": 12190,
+          "out": 39459,
+          "cost_usd": 2.7012
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "kimi-k3-1",
+        "antitrust-competition/analyze-antitrust-hsr-strategy"
+      ],
+      "cost_usd": 3.7334,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 92,
+          "in": 1519488,
+          "cc": 0,
+          "cr": 0,
+          "out": 57870,
+          "cost_usd": 3.7334
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "kimi-k3-1",
+        "arbitration-international-dispute-resolution/analyze-arbitration-agreement-markup-analysis"
+      ],
+      "cost_usd": 16.6267,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 64,
+          "in": 8098242,
+          "cc": 0,
+          "cr": 0,
+          "out": 35848,
+          "cost_usd": 16.6267
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "kimi-k3-1",
+        "banking-finance/analyze-counterparty-markup-of-senior-secured-credit-facility-term-sheet"
+      ],
+      "cost_usd": 3.9804,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 66,
+          "in": 1826974,
+          "cc": 0,
+          "cr": 0,
+          "out": 27205,
+          "cost_usd": 3.9804
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "kimi-k3-1",
+        "bankruptcy-restructuring/analyze-counterparty-markup-of-plan-of-reorganization"
+      ],
+      "cost_usd": 2.4089,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 40,
+          "in": 1021653,
+          "cc": 0,
+          "cr": 0,
+          "out": 30462,
+          "cost_usd": 2.4089
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "kimi-k3-1",
+        "capital-markets/analyze-counterparty-markup-of-underwriting-agreement"
+      ],
+      "cost_usd": 2.7679,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 58,
+          "in": 1229124,
+          "cc": 0,
+          "cr": 0,
+          "out": 25801,
+          "cost_usd": 2.7679
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "kimi-k3-1",
+        "corporate-governance/analyze-compliance-program-gaps"
+      ],
+      "cost_usd": 5.2974,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 50,
+          "in": 2402703,
+          "cc": 0,
+          "cr": 0,
+          "out": 40999,
+          "cost_usd": 5.2974
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "kimi-k3-1",
+        "corporate-ma/analyze-change-of-control-provisions-across-targets-material-contracts"
+      ],
+      "cost_usd": 3.7533,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 57,
+          "in": 1672391,
+          "cc": 0,
+          "cr": 0,
+          "out": 34045,
+          "cost_usd": 3.7533
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "kimi-k3-1",
+        "data-privacy-cybersecurity/analyze-counterparty-markup-of-cross"
+      ],
+      "cost_usd": 8.5639,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 61,
+          "in": 4086689,
+          "cc": 0,
+          "cr": 0,
+          "out": 32546,
+          "cost_usd": 8.5639
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "kimi-k3-1",
+        "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement"
+      ],
+      "cost_usd": 0.0,
+      "traces": {}
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "kimi-k3-1",
+        "employment-labor/analyze-counterparty-markup-of-executive-employment-agreement"
+      ],
+      "cost_usd": 3.823,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 59,
+          "in": 1673964,
+          "cc": 0,
+          "cr": 24466,
+          "out": 43261,
+          "cost_usd": 3.823
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "kimi-k3-1",
+        "energy-natural-resources/analyze-counterparty-markup-of-concession-agreement"
+      ],
+      "cost_usd": 7.1233,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 62,
+          "in": 3350346,
+          "cc": 0,
+          "cr": 0,
+          "out": 35215,
+          "cost_usd": 7.1233
+        }
+      }
+    },
+    {
+      "identity": [
+        "aa-v1.0",
+        "kimi-k3-1",
+        "environmental-esg/analyze-counterparty-markup-of-administrative-settlement-agreement"
+      ],
+      "cost_usd": 4.9726,
+      "traces": {
+        "gemini-3.1-pro-preview": {
+          "calls": 71,
+          "in": 2228381,
+          "cc": 0,
+          "cr": 0,
+          "out": 42983,
+          "cost_usd": 4.9726
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "deepseek-v41-flash-1017",
+        "antitrust-competition/analyze-antitrust-hsr-strategy"
+      ],
+      "cost_usd": 5.98,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 92,
+          "in": 15340,
+          "cc": 97146,
+          "cr": 2491030,
+          "out": 14436,
+          "cost_usd": 1.3742
+        },
+        "gpt-5.5": {
+          "calls": 92,
+          "in": 2259707,
+          "cc": 0,
+          "cr": 1612032,
+          "out": 18714,
+          "cost_usd": 4.6058
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "deepseek-v41-flash-1017",
+        "arbitration-international-dispute-resolution/analyze-arbitration-agreement-markup-analysis"
+      ],
+      "cost_usd": 6.5561,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 64,
+          "in": 11119,
+          "cc": 66794,
+          "cr": 4208022,
+          "out": 9459,
+          "cost_usd": 1.6881
+        },
+        "gpt-5.5": {
+          "calls": 64,
+          "in": 3512448,
+          "cc": 0,
+          "cr": 2889984,
+          "out": 10355,
+          "cost_usd": 4.868
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "deepseek-v41-flash-1017",
+        "banking-finance/analyze-counterparty-markup-of-senior-secured-credit-facility-term-sheet"
+      ],
+      "cost_usd": 4.7713,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 66,
+          "in": 11325,
+          "cc": 46538,
+          "cr": 3024970,
+          "out": 9044,
+          "cost_usd": 1.2516
+        },
+        "gpt-5.5": {
+          "calls": 66,
+          "in": 2533638,
+          "cc": 0,
+          "cr": 2097920,
+          "out": 9737,
+          "cost_usd": 3.5197
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "deepseek-v41-flash-1017",
+        "bankruptcy-restructuring/analyze-counterparty-markup-of-plan-of-reorganization"
+      ],
+      "cost_usd": 13.5032,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 40,
+          "in": 7402,
+          "cc": 2157400,
+          "cr": 0,
+          "out": 7589,
+          "cost_usd": 8.2263
+        },
+        "gpt-5.5": {
+          "calls": 78,
+          "in": 3478452,
+          "cc": 0,
+          "cr": 2834432,
+          "out": 21321,
+          "cost_usd": 5.2769
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "deepseek-v41-flash-1017",
+        "capital-markets/analyze-counterparty-markup-of-underwriting-agreement"
+      ],
+      "cost_usd": 6.6813,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 58,
+          "in": 9819,
+          "cc": 55318,
+          "cr": 3153126,
+          "out": 7295,
+          "cost_usd": 1.2923
+        },
+        "gpt-5.5": {
+          "calls": 58,
+          "in": 2459871,
+          "cc": 0,
+          "cr": 1587456,
+          "out": 7776,
+          "cost_usd": 5.3891
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "deepseek-v41-flash-1017",
+        "corporate-governance/analyze-compliance-program-gaps"
+      ],
+      "cost_usd": 17.0692,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 50,
+          "in": 9272,
+          "cc": 3187250,
+          "cr": 0,
+          "out": 7854,
+          "cost_usd": 12.0978
+        },
+        "gpt-5.5": {
+          "calls": 50,
+          "in": 2713342,
+          "cc": 0,
+          "cr": 1964800,
+          "out": 8208,
+          "cost_usd": 4.9714
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "deepseek-v41-flash-1017",
+        "corporate-ma/analyze-change-of-control-provisions-across-targets-material-contracts"
+      ],
+      "cost_usd": 7.1495,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 57,
+          "in": 10202,
+          "cc": 72525,
+          "cr": 4061400,
+          "out": 8838,
+          "cost_usd": 1.6536
+        },
+        "gpt-5.5": {
+          "calls": 57,
+          "in": 3532572,
+          "cc": 0,
+          "cr": 2776320,
+          "out": 10883,
+          "cost_usd": 5.4959
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "deepseek-v41-flash-1017",
+        "data-privacy-cybersecurity/analyze-counterparty-markup-of-cross"
+      ],
+      "cost_usd": 10.2884,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 61,
+          "in": 10065,
+          "cc": 91300,
+          "cr": 5478000,
+          "out": 8886,
+          "cost_usd": 2.1493
+        },
+        "gpt-5.5": {
+          "calls": 61,
+          "in": 4826720,
+          "cc": 0,
+          "cr": 3615232,
+          "out": 9137,
+          "cost_usd": 8.1392
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "deepseek-v41-flash-1017",
+        "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement"
+      ],
+      "cost_usd": 8.2001,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 52,
+          "in": 9105,
+          "cc": 1024608,
+          "cr": 0,
+          "out": 9902,
+          "cost_usd": 4.0181
+        },
+        "gpt-5.5": {
+          "calls": 94,
+          "in": 1533196,
+          "cc": 0,
+          "cr": 950784,
+          "out": 26484,
+          "cost_usd": 4.182
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "deepseek-v41-flash-1017",
+        "employment-labor/analyze-counterparty-markup-of-executive-employment-agreement"
+      ],
+      "cost_usd": 5.0844,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 59,
+          "in": 10550,
+          "cc": 42003,
+          "cr": 2436174,
+          "out": 9921,
+          "cost_usd": 1.0688
+        },
+        "gpt-5.5": {
+          "calls": 59,
+          "in": 2090144,
+          "cc": 0,
+          "cr": 1508096,
+          "out": 11711,
+          "cost_usd": 4.0156
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "deepseek-v41-flash-1017",
+        "energy-natural-resources/analyze-counterparty-markup-of-concession-agreement"
+      ],
+      "cost_usd": 8.827,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 62,
+          "in": 10517,
+          "cc": 80993,
+          "cr": 4940573,
+          "out": 9407,
+          "cost_usd": 1.9586
+        },
+        "gpt-5.5": {
+          "calls": 62,
+          "in": 3940023,
+          "cc": 0,
+          "cr": 2908672,
+          "out": 8579,
+          "cost_usd": 6.8685
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "deepseek-v41-flash-1017",
+        "environmental-esg/analyze-counterparty-markup-of-administrative-settlement-agreement"
+      ],
+      "cost_usd": 8.8133,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 71,
+          "in": 12150,
+          "cc": 71911,
+          "cr": 5033770,
+          "out": 11844,
+          "cost_usd": 1.9939
+        },
+        "gpt-5.5": {
+          "calls": 71,
+          "in": 4322087,
+          "cc": 0,
+          "cr": 3368192,
+          "out": 12193,
+          "cost_usd": 6.8194
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "glm-5-3-flash",
+        "antitrust-competition/analyze-antitrust-hsr-strategy"
+      ],
+      "cost_usd": 3.6198,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 92,
+          "in": 15340,
+          "cc": 52860,
+          "cr": 1327741,
+          "out": 14721,
+          "cost_usd": 0.8634
+        },
+        "gpt-5.5": {
+          "calls": 92,
+          "in": 1205636,
+          "cc": 0,
+          "cr": 866560,
+          "out": 20926,
+          "cost_usd": 2.7564
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "glm-5-3-flash",
+        "arbitration-international-dispute-resolution/analyze-arbitration-agreement-markup-analysis"
+      ],
+      "cost_usd": 4.1375,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 64,
+          "in": 11119,
+          "cc": 35270,
+          "cr": 2222010,
+          "out": 9441,
+          "cost_usd": 0.9738
+        },
+        "gpt-5.5": {
+          "calls": 64,
+          "in": 1944960,
+          "cc": 0,
+          "cr": 1527552,
+          "out": 10429,
+          "cost_usd": 3.1637
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "glm-5-3-flash",
+        "banking-finance/analyze-counterparty-markup-of-senior-secured-credit-facility-term-sheet"
+      ],
+      "cost_usd": 4.0437,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 66,
+          "in": 11325,
+          "cc": 40286,
+          "cr": 2618590,
+          "out": 9147,
+          "cost_usd": 1.1078
+        },
+        "gpt-5.5": {
+          "calls": 66,
+          "in": 2278614,
+          "cc": 0,
+          "cr": 1940736,
+          "out": 9203,
+          "cost_usd": 2.9358
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "glm-5-3-flash",
+        "bankruptcy-restructuring/analyze-counterparty-markup-of-plan-of-reorganization"
+      ],
+      "cost_usd": 2.1743,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 40,
+          "in": 7402,
+          "cc": 22675,
+          "cr": 884205,
+          "out": 7489,
+          "cost_usd": 0.4848
+        },
+        "gpt-5.5": {
+          "calls": 40,
+          "in": 766330,
+          "cc": 0,
+          "cr": 541952,
+          "out": 9887,
+          "cost_usd": 1.6895
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "glm-5-3-flash",
+        "capital-markets/analyze-counterparty-markup-of-underwriting-agreement"
+      ],
+      "cost_usd": 3.0016,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 58,
+          "in": 9819,
+          "cc": 24309,
+          "cr": 1385613,
+          "out": 7347,
+          "cost_usd": 0.6465
+        },
+        "gpt-5.5": {
+          "calls": 58,
+          "in": 1238217,
+          "cc": 0,
+          "cr": 902656,
+          "out": 7531,
+          "cost_usd": 2.3551
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "glm-5-3-flash",
+        "corporate-governance/analyze-compliance-program-gaps"
+      ],
+      "cost_usd": 7.7662,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 50,
+          "in": 9272,
+          "cc": 1423250,
+          "cr": 0,
+          "out": 7985,
+          "cost_usd": 5.4848
+        },
+        "gpt-5.5": {
+          "calls": 50,
+          "in": 1218942,
+          "cc": 0,
+          "cr": 904704,
+          "out": 8595,
+          "cost_usd": 2.2814
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "glm-5-3-flash",
+        "corporate-ma/analyze-change-of-control-provisions-across-targets-material-contracts"
+      ],
+      "cost_usd": 2.6268,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 57,
+          "in": 10202,
+          "cc": 25515,
+          "cr": 1428840,
+          "out": 8215,
+          "cost_usd": 0.6782
+        },
+        "gpt-5.5": {
+          "calls": 57,
+          "in": 1267962,
+          "cc": 0,
+          "cr": 1044480,
+          "out": 10299,
+          "cost_usd": 1.9486
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "glm-5-3-flash",
+        "data-privacy-cybersecurity/analyze-counterparty-markup-of-cross"
+      ],
+      "cost_usd": 4.9684,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 61,
+          "in": 10065,
+          "cc": 45577,
+          "cr": 2734620,
+          "out": 8866,
+          "cost_usd": 1.1545
+        },
+        "gpt-5.5": {
+          "calls": 61,
+          "in": 2383792,
+          "cc": 0,
+          "cr": 1855488,
+          "out": 8155,
+          "cost_usd": 3.8139
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "glm-5-3-flash",
+        "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement"
+      ],
+      "cost_usd": 4.8793,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 52,
+          "in": 9105,
+          "cc": 806000,
+          "cr": 0,
+          "out": 10322,
+          "cost_usd": 3.2046
+        },
+        "gpt-5.5": {
+          "calls": 52,
+          "in": 665033,
+          "cc": 0,
+          "cr": 445184,
+          "out": 11759,
+          "cost_usd": 1.6746
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "glm-5-3-flash",
+        "employment-labor/analyze-counterparty-markup-of-executive-employment-agreement"
+      ],
+      "cost_usd": 3.6413,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 59,
+          "in": 10550,
+          "cc": 29817,
+          "cr": 1729386,
+          "out": 9573,
+          "cost_usd": 0.8059
+        },
+        "gpt-5.5": {
+          "calls": 59,
+          "in": 1505454,
+          "cc": 0,
+          "cr": 1118720,
+          "out": 11413,
+          "cost_usd": 2.8354
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "glm-5-3-flash",
+        "energy-natural-resources/analyze-counterparty-markup-of-concession-agreement"
+      ],
+      "cost_usd": 4.0488,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 62,
+          "in": 10517,
+          "cc": 34364,
+          "cr": 2096204,
+          "out": 8476,
+          "cost_usd": 0.9164
+        },
+        "gpt-5.5": {
+          "calls": 62,
+          "in": 1800713,
+          "cc": 0,
+          "cr": 1363968,
+          "out": 8890,
+          "cost_usd": 3.1324
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "glm-5-3-flash",
+        "environmental-esg/analyze-counterparty-markup-of-administrative-settlement-agreement"
+      ],
+      "cost_usd": 5.6656,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 71,
+          "in": 12150,
+          "cc": 38396,
+          "cr": 2687720,
+          "out": 12003,
+          "cost_usd": 1.1668
+        },
+        "gpt-5.5": {
+          "calls": 71,
+          "in": 2282612,
+          "cc": 0,
+          "cr": 1619712,
+          "out": 12481,
+          "cost_usd": 4.4988
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "kimi-k3-1",
+        "antitrust-competition/analyze-antitrust-hsr-strategy"
+      ],
+      "cost_usd": 4.6529,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 92,
+          "in": 15340,
+          "cc": 72496,
+          "cr": 1780731,
+          "out": 14656,
+          "cost_usd": 1.0719
+        },
+        "gpt-5.5": {
+          "calls": 92,
+          "in": 1547744,
+          "cc": 0,
+          "cr": 1058560,
+          "out": 20191,
+          "cost_usd": 3.5809
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "kimi-k3-1",
+        "arbitration-international-dispute-resolution/analyze-arbitration-agreement-markup-analysis"
+      ],
+      "cost_usd": 4.2442,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 64,
+          "in": 11119,
+          "cc": 35386,
+          "cr": 2229318,
+          "out": 10331,
+          "cost_usd": 0.9898
+        },
+        "gpt-5.5": {
+          "calls": 64,
+          "in": 1947136,
+          "cc": 0,
+          "cr": 1527552,
+          "out": 13089,
+          "cost_usd": 3.2544
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "kimi-k3-1",
+        "banking-finance/analyze-counterparty-markup-of-senior-secured-credit-facility-term-sheet"
+      ],
+      "cost_usd": 5.9827,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 66,
+          "in": 11325,
+          "cc": 55045,
+          "cr": 3577925,
+          "out": 9371,
+          "cost_usd": 1.4543
+        },
+        "gpt-5.5": {
+          "calls": 66,
+          "in": 2983560,
+          "cc": 0,
+          "cr": 2374400,
+          "out": 9845,
+          "cost_usd": 4.5283
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "kimi-k3-1",
+        "bankruptcy-restructuring/analyze-counterparty-markup-of-plan-of-reorganization"
+      ],
+      "cost_usd": 7.9596,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 40,
+          "in": 7402,
+          "cc": 1236440,
+          "cr": 0,
+          "out": 8935,
+          "cost_usd": 4.7929
+        },
+        "gpt-5.5": {
+          "calls": 77,
+          "in": 1980104,
+          "cc": 0,
+          "cr": 1647360,
+          "out": 22644,
+          "cost_usd": 3.1667
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "kimi-k3-1",
+        "capital-markets/analyze-counterparty-markup-of-underwriting-agreement"
+      ],
+      "cost_usd": 4.4632,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 58,
+          "in": 9819,
+          "cc": 47980,
+          "cr": 2734860,
+          "out": 7908,
+          "cost_usd": 1.1485
+        },
+        "gpt-5.5": {
+          "calls": 58,
+          "in": 2204613,
+          "cc": 0,
+          "cr": 1768704,
+          "out": 8360,
+          "cost_usd": 3.3147
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "kimi-k3-1",
+        "corporate-governance/analyze-compliance-program-gaps"
+      ],
+      "cost_usd": 9.7312,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 50,
+          "in": 9272,
+          "cc": 1615150,
+          "cr": 0,
+          "out": 9167,
+          "cost_usd": 6.2221
+        },
+        "gpt-5.5": {
+          "calls": 97,
+          "in": 2661336,
+          "cc": 0,
+          "cr": 2311680,
+          "out": 20165,
+          "cost_usd": 3.5091
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "kimi-k3-1",
+        "corporate-ma/analyze-change-of-control-provisions-across-targets-material-contracts"
+      ],
+      "cost_usd": 8.1278,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 92,
+          "in": 16795,
+          "cc": 1210283,
+          "cr": 1882608,
+          "out": 14404,
+          "cost_usd": 5.3698
+        },
+        "gpt-5.5": {
+          "calls": 57,
+          "in": 1625694,
+          "cc": 0,
+          "cr": 1262080,
+          "out": 10298,
+          "cost_usd": 2.758
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "kimi-k3-1",
+        "data-privacy-cybersecurity/analyze-counterparty-markup-of-cross"
+      ],
+      "cost_usd": 8.4218,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 61,
+          "in": 10065,
+          "cc": 88605,
+          "cr": 5316300,
+          "out": 9930,
+          "cost_usd": 2.1063
+        },
+        "gpt-5.5": {
+          "calls": 61,
+          "in": 4529162,
+          "cc": 0,
+          "cr": 3699200,
+          "out": 10537,
+          "cost_usd": 6.3155
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "kimi-k3-1",
+        "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement"
+      ],
+      "cost_usd": 6.0112,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 52,
+          "in": 9105,
+          "cc": 929656,
+          "cr": 0,
+          "out": 10311,
+          "cost_usd": 3.6682
+        },
+        "gpt-5.5": {
+          "calls": 52,
+          "in": 795553,
+          "cc": 0,
+          "cr": 445184,
+          "out": 12286,
+          "cost_usd": 2.343
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "kimi-k3-1",
+        "employment-labor/analyze-counterparty-markup-of-executive-employment-agreement"
+      ],
+      "cost_usd": 3.938,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 59,
+          "in": 10550,
+          "cc": 31555,
+          "cr": 1830190,
+          "out": 9854,
+          "cost_usd": 0.8468
+        },
+        "gpt-5.5": {
+          "calls": 59,
+          "in": 1591830,
+          "cc": 0,
+          "cr": 1164032,
+          "out": 12339,
+          "cost_usd": 3.0912
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "kimi-k3-1",
+        "energy-natural-resources/analyze-counterparty-markup-of-concession-agreement"
+      ],
+      "cost_usd": 5.1553,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 62,
+          "in": 10517,
+          "cc": 53708,
+          "cr": 3276188,
+          "out": 9150,
+          "cost_usd": 1.3531
+        },
+        "gpt-5.5": {
+          "calls": 62,
+          "in": 2485813,
+          "cc": 0,
+          "cr": 1984000,
+          "out": 10039,
+          "cost_usd": 3.8022
+        }
+      }
+    },
+    {
+      "identity": [
+        "vals-v1.1",
+        "kimi-k3-1",
+        "environmental-esg/analyze-counterparty-markup-of-administrative-settlement-agreement"
+      ],
+      "cost_usd": 4.7586,
+      "traces": {
+        "claude-sonnet-4-6": {
+          "calls": 71,
+          "in": 12150,
+          "cc": 44606,
+          "cr": 3122420,
+          "out": 12234,
+          "cost_usd": 1.324
+        },
+        "gpt-5.5": {
+          "calls": 71,
+          "in": 2646345,
+          "cc": 0,
+          "cr": 2269696,
+          "out": 13885,
+          "cost_usd": 3.4346
+        }
+      }
+    }
+  ]
+}

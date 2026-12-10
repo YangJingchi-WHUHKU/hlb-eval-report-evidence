@@ -1,0 +1,27 @@
+{
+  "schema": "vals-120-preflight-status-v1",
+  "purpose": "HLB Eval 报告中的大规模实际状态核查",
+  "checkedOn": "2026-12-10",
+  "method": "BM2 SSH 只读；未启动主跑、未调用付费 Judge、未写入共享存储",
+  "observations": [
+    {
+      "path": "/pfs1/agentic-posttraining/yangjingchi/vals-120-eval/audit/vals-120-v1/batch-status.json",
+      "status": "missing"
+    },
+    {
+      "path": "/pfs1/agentic-posttraining/yangjingchi/vals-120-eval/audit/vals-120-v1/completed-units.jsonl",
+      "status": "missing"
+    },
+    {
+      "path": "/pfs1/agentic-posttraining/yangjingchi/judge-runs/vals-120-v1/_daemon/judge-status.json",
+      "status": "missing"
+    },
+    {
+      "path": "/pfs1/agentic-posttraining/yangjingchi/judge-runs/vals-120-v1/_daemon/results.jsonl",
+      "status": "missing"
+    }
+  ],
+  "scope": "仅证明锁定接入目录未形成对应状态和产出记录；不能把不存在的文件计为 0 份答卷、0 次调用或已完成但尚未评分。",
+  "conclusion": "报告按扩展配置与评分入口准备完毕、尚无批量答卷或评分回执表述。",
+  "costBasis": "JUDGE_EXPERIMENT_LOG.md 记录的当时余额与估算；本次没有重新查询付费平台余额。"
+}

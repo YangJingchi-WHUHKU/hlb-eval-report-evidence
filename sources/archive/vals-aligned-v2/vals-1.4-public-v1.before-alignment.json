@@ -1,0 +1,32 @@
+{
+  "schema": "hlab-vals-public-execution-profile-v1",
+  "profileId": "vals-1.4-public-v1",
+  "upstreamCommit": "580611b6af43152162546fffad8b0143938a397f",
+  "upstreamVersion": "1.4.0",
+  "typicalHarnessValuesSource": "configs/vals-v1.1.json:harnessParametersFromOfficialRun",
+  "maxTurns": 200,
+  "shellTimeoutSeconds": 60,
+  "requestTimeoutSeconds": null,
+  "requestTimeoutSource": "model-library utils.py native defaults: read 3800s, connect 5s, write 60s, pool 60s",
+  "endpoint": "http://180.76.174.151:8744/v1",
+  "sandboxImplementation": "controlled-harbor-docker-v1",
+  "sandboxImage": "lab-sandbox:latest",
+  "sandboxImageDigest": "sha256:13aaf4d0ba3fd0436a4f6a0793b3a35473bcc539bcbc079c977b47539e6ba1af",
+  "resultCharacterCap": 50000,
+  "resultCharacterCapSource": "local-cap-choice-50000",
+  "finishNudge": "You have not called the finish tool. Review your required deliverables; when they are complete, call finish with a summary and their paths.",
+  "finishNudgeSource": "local-nudge-v1",
+  "compaction": {"threshold_percentage": 0.85, "compact_on_max_context": true},
+  "compactionSource": "library-default-v1; local-overflow-v1",
+  "pathExpansionSource": "local-path-expansion-v1",
+  "imageSource": "local-image-v1",
+  "registry": "configs/inferhub-registry-v1.yaml",
+  "modelIds": ["kimi-k3-1", "glm-5-3-flash", "deepseek-v41-flash-1017"],
+  "sampling": {
+    "temperature": 0.0,
+    "reasoningEffort": "max",
+    "topP": {"glm-5-3-flash": 0.95},
+    "maxTokens": 128000
+  },
+  "judgeEnabled": false
+}

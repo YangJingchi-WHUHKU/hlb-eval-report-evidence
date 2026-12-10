@@ -1,0 +1,14 @@
+{
+  "schema": "judge-batch-receipt-v1",
+  "runName": "full72-v2",
+  "completedAt": "2026-12-10T01:05:01.910084+00:00",
+  "elapsedSeconds": 1798.58,
+  "attempted": 58,
+  "failedSubprocesses": 0,
+  "summaryPath": "/data/yangjingchi/official-evals-g4/work/audit/judge-scores-summary-full72-v2.json",
+  "summarySha256": "ff269700b3f8df8797e4a85390cbc2cc865cc8dce5dc6a361e7cbd69ffa63d4d",
+  "completeUnits": 71,
+  "incompleteErrorUnits": 1,
+  "pendingUnits": 0,
+  "partialUnits": 0
+}

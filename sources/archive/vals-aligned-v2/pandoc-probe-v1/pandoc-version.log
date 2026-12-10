@@ -1,0 +1,6 @@
+pandoc 3.11
+Features: +server +lua
+---
+/usr/local/bin/pandoc
+---
+-rwxr-xr-x. 1 root root 175334896 Oct 19 18:39 /usr/local/bin/pandoc

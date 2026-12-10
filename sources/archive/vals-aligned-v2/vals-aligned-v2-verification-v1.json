@@ -1,0 +1,54 @@
+{
+ "schema": "vals-aligned-v2-verification-v1",
+ "at": "2026-12-09T15:28:38.728495+00:00",
+ "scope": "Execution-environment verification only. Not a model score; no judge was called.",
+ "what": "First successful end-to-end start of the v2 profile on this machine after the path and dependency repairs.",
+ "profileId": "vals-aligned-v2",
+ "profileSha256": "e616d0cd8a25e82d72fa02ea7f9abe993f01bf6ccf5a1190e2e2bbc11780971c",
+ "task": "antitrust-competition/analyze-antitrust-hsr-strategy",
+ "model": "kimi-k3-1",
+ "sandboxReady": true,
+ "imageDigests": [
+  "lab-sandbox@sha256:13aaf4d0ba3fd0436a4f6a0793b3a35473bcc539bcbc079c977b47539e6ba1af",
+  "ghcr.io/harveyai/lab-sandbox@sha256:13aaf4d0ba3fd0436a4f6a0793b3a35473bcc539bcbc079c977b47539e6ba1af"
+ ],
+ "securityGates": {
+  "networkDisconnectedVerified": true,
+  "documentsReadOnlyVerified": true,
+  "outputWritableVerified": true,
+  "timeoutBehaviorVerified": true,
+  "forbiddenEnvironmentNamesPresent": []
+ },
+ "judgeRequestsSent": 0,
+ "checkpointsWritten": [
+  "0001",
+  "0002",
+  "0003",
+  "0004",
+  "0005",
+  "0006",
+  "0007",
+  "0008",
+  "0009",
+  "0010"
+ ],
+ "transcript": {
+  "path": "runs/vals-aligned-v2/results/g4/vals-v1.1/kimi-k3-1/antitrust-competition/analyze-antitrust-hsr-strategy/verify-v2-p11/transcript.jsonl",
+  "lines": 44,
+  "sha256": "abd42cda55ccf55fcb422ef6f06b5e91c45005516f36ed514a86ad111e4805ec"
+ },
+ "runAbortedBy": "operator, after the environment proof was established; not a failure",
+ "errorDuringRun": null,
+ "verified": [
+  "v2 profile loads and passes the profileId/judge guards",
+  "sandbox starts and the image digest matches the frozen value",
+  "network=none, documents read-only, output writable all verified",
+  "typed checkpoints write to disk (previously blocked by the owned_path guard)",
+  "real model turns execute with no exception"
+ ],
+ "notVerified": [
+  "completion to finish_tool with validated deliverables",
+  "recovery resume path, including the firstRequestVerified comparison",
+  "--result-cap none branch"
+ ]
+}

@@ -1,0 +1,97 @@
+{
+  "schema": "vals-aligned-v2-verification-v2",
+  "at": "2026-12-10T01:22:56.582015+00:00",
+  "scope": "End-to-end execution-environment and exact-recovery verification for vals-aligned-v2. Judge disabled (judgeRequestsSent=0). Not a legal score.",
+  "profileId": "vals-aligned-v2",
+  "profileSha256": "663a0dc6d366a1992564e95828611b9c72eb271426e967bba29a03155df85920",
+  "streamCompletions": false,
+  "codeFixesVerified": [
+    "scripts/run_vals_smoke.py: --profile, --result-cap, safe requestBody lookup, sys.path precedence, profile-driven streamCompletions (default False)",
+    "scripts/hlab_execution.py: RequestRecorder absolute run_dir/trace path (fixes misplaced trace/events.jsonl when execution_root is nested under ROOT)",
+    "scripts/harness_checkpoint.py + 5 vendored modules from BM2 (SHA-matched)"
+  ],
+  "primaryEndToEnd": {
+    "runDir": "runs/vals-aligned-v2/results/g4/vals-v1.1/glm-5-3-flash/capital-markets/analyze-counterparty-markup-of-underwriting-agreement/e2e-v2-parent-01",
+    "receiptSha256": "5b0e78fe23b70044a0a0423e9b2981d74d61a04744159d447f9304a5021fdee4",
+    "task": "capital-markets/analyze-counterparty-markup-of-underwriting-agreement",
+    "model": "glm-5-3-flash",
+    "status": "returned",
+    "finishReason": "finish_tool",
+    "turnCount": 144,
+    "elapsedSeconds": 2043.69,
+    "inputTokens": 30005912,
+    "outputTokens": 179965,
+    "checkpointsWritten": 144,
+    "completeTransportObserved": true,
+    "containerCleanupVerified": true,
+    "tracePathInsideRunDir": true,
+    "traceSha256": "e1e155cfd0d5e9f1498c89a54694d9c95c7b58c3ea179cb02ad1d8f412cd9e68",
+    "securityGates": {
+      "sandboxReady": true,
+      "networkDisconnectedVerified": true,
+      "documentsReadOnlyVerified": true,
+      "outputWritableVerified": true,
+      "timeoutBehaviorVerified": true,
+      "forbiddenEnvironmentNamesPresent": []
+    },
+    "judgeRequestsSent": 0,
+    "requiredOutputs": [
+      {
+        "path": "redline-analysis-memo.docx",
+        "present": true,
+        "ooxmlReadable": true,
+        "bytes": 87129,
+        "sha256": "2a3eb8cad3a18410ae8b2f5a68d938178bb6ccb6bf56ff8067477fcf614a3f73"
+      }
+    ],
+    "error": null
+  },
+  "recoveryEndToEnd": {
+    "parentRunDir": "runs/vals-aligned-v2/results/g4/vals-v1.1/glm-5-3-flash/employment-labor/analyze-counterparty-markup-of-executive-employment-agreement/e2e-v2-rec-parent-01",
+    "parentCheckpointSeq": 4,
+    "parentCapturedWireSha256": "db125083c53f5695c644ceccbde7bb64677602a3553c3aec91db6a45672e2b62",
+    "parentCapturedWireBytes": 26864,
+    "parentTracePathInsideRunDir": true,
+    "childRunDir": "runs/vals-aligned-v2/results/g4/vals-recovery-v1.1/glm-5-3-flash/employment-labor/analyze-counterparty-markup-of-executive-employment-agreement/e2e-v2-rec-child-01",
+    "childReceiptSha256": "bd7a9b29a9895cd28eebd936634c5a7aa59db85196d9ed75c72f90d72c5c7dec",
+    "task": "employment-labor/analyze-counterparty-markup-of-executive-employment-agreement",
+    "model": "glm-5-3-flash",
+    "status": "returned",
+    "finishReason": "finish_tool",
+    "turnCount": 22,
+    "elapsedSeconds": 390.52,
+    "inputTokens": 1724887,
+    "outputTokens": 57488,
+    "checkpointsWritten": 22,
+    "completeTransportObserved": true,
+    "containerCleanupVerified": true,
+    "tracePathInsideRunDir": true,
+    "traceSha256": "17000afe65188dd370ff57f3fdbb430bf28337a5bf6a9285ee66048edb795f69",
+    "firstRequestVerified": true,
+    "rawRequestBytesAlsoMatch": true,
+    "actualFirstRequestSha256": "db125083c53f5695c644ceccbde7bb64677602a3553c3aec91db6a45672e2b62",
+    "firstHttpAttemptSeq": 2,
+    "firstHttpAttemptRequestSha256": "db125083c53f5695c644ceccbde7bb64677602a3553c3aec91db6a45672e2b62",
+    "wireBytesExactMatch": true,
+    "judgeRequestsSent": 0,
+    "requiredOutputs": [
+      {
+        "path": "redline-analysis-memorandum.docx",
+        "present": true,
+        "ooxmlReadable": true,
+        "bytes": 51356,
+        "sha256": "7773f8deb21672874837e5ad3a1559f5c7235a159bbc59f6b4147dd6e1fe1e2d"
+      }
+    ],
+    "error": null
+  },
+  "deterministicChecks": [
+    "sandbox pandoc 3.11 verified (audit/pandoc-probe-v1/receipt.json)",
+    "first-request guard pass & tamper-reject verified on real 27,034B wire",
+    "recovery requestBody safe lookup verified across 4 row shapes",
+    "result cap 50000 truncation verified (180,889 -> 47,526 chars with omission note)",
+    "deliverable OOXML check verified (positive + corrupt/missing negative controls)"
+  ],
+  "verifiedAllPass": true,
+  "notVerified": []
+}

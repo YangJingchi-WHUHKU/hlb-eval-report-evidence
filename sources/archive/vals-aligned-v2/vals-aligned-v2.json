@@ -1,0 +1,87 @@
+{
+ "schema": "hlab-vals-execution-profile-v2",
+ "profileId": "vals-aligned-v2",
+ "supersedes": "vals-1.4-public-v1",
+ "supersededReason": "v1 mixed official declarations and local choices without separating them; v2 records each field's provenance inline.",
+ "alignmentRule": {
+  "baseline": "Harvey lab-core v1.4.0 — retained because VALS declares features (tool-result cap) that v1.1.0 lacks, while agent_loop.py and system_prompt.md are byte-identical across the two versions.",
+  "rule1_valsExplicit": "Where VALS explicitly declares a change, implement it.",
+  "rule2_valsUnderspecified": "Where VALS declares a change but no value, implement locally to the same purpose and label it.",
+  "rule3_valsSilent": "Where VALS says nothing, keep native Harvey behavior and invent nothing."
+ },
+ "sourceOfTruth": {
+  "methodologyPage": "audit/codex-review-20261207/vals-hlab-methodology.html",
+  "methodologyQuote": "Our improvements. Fixes we made to the harness on top of Harvey's: Context compaction instead of failing on context overflow. A nudge when a model stops without calling finish, instead of ending the run. A cap on the size of a single tool result. Images opened with read are shown as images, not as binary text. File tools expand $WORKSPACE_DIR, $DOCUMENTS_DIR and $OUTPUT_DIR, so deliverables written to those paths reach the judges.",
+  "officialPublicRun": "audit/kimi-k2.6-official-run.json",
+  "officialRunSha256": "583c76cf43b96730a0458471dbcd2cc7c965a24760a84d5e89b937a8c643d61d"
+ },
+ "upstreamCommit": "580611b6af43152162546fffad8b0143938a397f",
+ "upstreamVersion": "1.4.0",
+ "maxTurns": 200,
+ "maxTurnsProvenance": "official — lab_core v1.1.0 run.py:255 default, and the official public run's sampled parameters.",
+ "shellTimeoutSeconds": 60,
+ "shellTimeoutProvenance": "official — run.py:257 default, and the official public run's sampled parameters.",
+ "requestTimeoutSeconds": null,
+ "requestTimeoutSource": "model-library utils.py native defaults: read 3800s, connect 5s, write 60s, pool 60s",
+ "endpoint": "http://180.76.174.151:8744/v1",
+ "sandboxImplementation": "controlled-harbor-docker-v1",
+ "sandboxImage": "lab-sandbox:latest",
+ "sandboxImageDigest": "sha256:13aaf4d0ba3fd0436a4f6a0793b3a35473bcc539bcbc079c977b47539e6ba1af",
+ "sandboxProvenance": "local — official run used Daytona; local docker is the accepted compatible backend. Changes isolation plumbing, not model input.",
+ "pandocInSandbox": "3.11",
+ "pandocProvenance": "official — VALS 1.1 declares pandoc 3.11; verified present in the image, see audit/pandoc-probe-v1/receipt.json.",
+ "resultCharacterCap": 50000,
+ "resultCharacterCapProvenance": "declared-by-vals-value-local",
+ "resultCharacterCapNote": "VALS declares 'A cap on the size of a single tool result' but publishes no size. 50000 is a local choice. Native Harvey v1.1.0 has no cap at all. Switchable for the control experiment via --result-cap.",
+ "finishNudge": "You have not called the finish tool. Review your required deliverables; when they are complete, call finish with a summary and their paths.",
+ "finishNudgeProvenance": "declared-by-vals-text-local",
+ "finishNudgeNote": "VALS declares the nudge but publishes neither its wording nor its trigger bound. Text is local. It costs one extra model request when it fires.",
+ "compaction": {
+  "threshold_percentage": 0.85,
+  "compact_on_max_context": true
+ },
+ "compactionProvenance": "declared-by-vals-value-local",
+ "compactionNote": "VALS declares compaction but no threshold. 0.85 is a local choice carried over from the Model-library default path.",
+ "imageHandling": "as-image",
+ "imageProvenance": "declared-by-vals-implementation-local",
+ "imageNote": "VALS declares images opened with read are shown as images. Implementation is local. None of the twelve matrix tasks contain an image file, so this never fires on the current task set.",
+ "pathExpansion": [
+  "$WORKSPACE_DIR",
+  "$DOCUMENTS_DIR",
+  "$OUTPUT_DIR"
+ ],
+ "pathExpansionProvenance": "declared-by-vals-implementation-local",
+ "pathExpansionNote": "VALS declares the three variables expand in file tools. Implementation is local. Without it deliverables land on unexpanded paths and are never judged.",
+ "registry": "configs/inferhub-registry-v1.yaml",
+ "modelIds": [
+  "kimi-k3-1",
+  "glm-5-3-flash",
+  "deepseek-v41-flash-1017"
+ ],
+ "sampling": {
+  "temperature": 0.0,
+  "reasoningEffort": "max",
+  "topP": {
+   "glm-5-3-flash": 0.95
+  },
+  "maxTokens": 128000
+ },
+ "samplingProvenance": {
+  "temperature": "official — run.py:256 default and the official public run's sampled parameters.",
+  "reasoningEffort": "experimental-variable — the official run recorded reasoning_effort=null because its model id carries a -thinking suffix. We reach the same axis by parameter. Fix the rule per model, never leave it implicit.",
+  "topP": "local — per-model provider requirement.",
+  "maxTokens": "unpublished — VALS does not state it."
+ },
+ "officialObservableAnchors": {
+  "avgTurnsOver120Tasks": 23.9,
+  "avgQuerySeconds": 70.3,
+  "medianQuerySeconds": 12.8,
+  "officialConcurrency": 35,
+  "officialSandboxProvider": "daytona",
+  "note": "From the methodology page's published per-model metrics. Use for sanity comparison of trajectory length, not as a pass gate."
+ },
+  "judgeEnabled": false,
+  "judgeNote": "Grader and judge are out of scope for this profile. Scoring is not performed.",
+  "streamCompletions": false,
+  "streamCompletionsProvenance": "local-observability-requirement — RequestRecorder requires non-streaming HTTP responses to capture complete requestBody/responseBody hashes and verify first-request wire bytes on recovery (stream=True marks every http_attempt traceComplete=False and requestBody.readable=False). Changing streaming does not change model prompt/sampling semantics; keep false so full byte-level audit and recovery proofs hold."
+}

@@ -1,0 +1,30 @@
+{
+ "schema": "sandbox-pandoc-probe-v1",
+ "at": "2026-12-09T08:47:20.722128+00:00",
+ "question": "VALS 1.1 declares pandoc 3.11; does the sandbox image actually carry it?",
+ "method": "podman run --rm localhost/lab-sandbox:latest sh -lc 'pandoc --version'",
+ "image": {
+  "repo": "localhost/lab-sandbox",
+  "tag": "latest",
+  "id": "eae94cb991a3",
+  "alsoTagged": "ghcr.io/harveyai/lab-sandbox:latest",
+  "sizeBytes": null,
+  "created": "7 weeks ago"
+ },
+ "observed": {
+  "pandocVersion": "3.11",
+  "binary": "/usr/local/bin/pandoc",
+  "binaryBytes": 175334896,
+  "binaryMtime": "Oct 19 18:39",
+  "lua": "present"
+ },
+ "verdict": "MATCH — sandbox pandoc 3.11 equals the version VALS 1.1 declares",
+ "hostPandocNotInPath": true,
+ "note": "Host pandoc (3.7.0.2) does not enter the execution chain; only the in-image binary matters.",
+ "rawLog": {
+  "path": "audit/pandoc-probe-v1/pandoc-version.log",
+  "bytes": 134,
+  "sha256": "9933c7c60ca7fda2a12189128d21d015f29663a94b9ac1899b6ee85ea5e801f2"
+ },
+ "scope": "Execution-environment check only. Not a model score and not a judge input."
+}

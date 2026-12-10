@@ -1,0 +1,1402 @@
+{
+  "schema": "lab-public-rollout-matrix-120-v1",
+  "createdAt": "2026-12-10T01:28:40.644870+00:00",
+  "status": "prepared-awaiting-user-launch-approval",
+  "profileRef": "configs/vals-aligned-v2.json",
+  "profileId": "vals-aligned-v2",
+  "publicDatasetCommit": "813305193c0c61f712252e35db2c9bf8c3fc2a5e",
+  "publicInitialCount": 1251,
+  "taskCount": 120,
+  "models": [
+    "kimi-k3-1",
+    "glm-5-3-flash",
+    "deepseek-v41-flash-1017"
+  ],
+  "totalUnits": 360,
+  "judgeEnabled": false,
+  "taskSelection": {
+    "method": "Deterministic 24 practice areas x 5 tasks = 120 tasks from the 1,251 public initial dataset. Strictly includes all 12 prior matrix tasks (rollout-matrix-v1.json) and fills each area's remaining slots round-robin across work_types (lexicographic first per work_type).",
+    "notOfficialPrivate120Holdout": true,
+    "overlapWithPrior12Matrix": 12,
+    "workTypeDistribution": {
+      "analyze": 48,
+      "draft": 40,
+      "research": 8,
+      "review": 24
+    },
+    "areasCovered": 24,
+    "tasksPerArea": 5,
+    "criteriaInputPolicy": "Only original task instructions and task documents go to the agent. Grading criteria/rubrics never enter agent input."
+  },
+  "tasks": [
+    "antitrust-competition/analyze-antitrust-hsr-strategy",
+    "antitrust-competition/analyze-counterparty-markup-of-protective-order",
+    "antitrust-competition/compare-leniency-programs-across-three-jurisdictions",
+    "antitrust-competition/draft-antitrust-competition",
+    "antitrust-competition/draft-competitor-confidentiality-agreement-review",
+    "arbitration-international-dispute-resolution/analyze-arbitration-agreement-markup-analysis",
+    "arbitration-international-dispute-resolution/analyze-arbitration-award-for-new-york-convention-enforcement-defenses",
+    "arbitration-international-dispute-resolution/draft-application-to-set-aside-arbitration-award",
+    "arbitration-international-dispute-resolution/draft-arbitrator-nomination-letter",
+    "arbitration-international-dispute-resolution/draft-markup-of-arbitration-agreement",
+    "banking-finance/analyze-counterparty-markup-of-senior-secured-credit-facility-term-sheet",
+    "banking-finance/analyze-credit-agreement-markup",
+    "banking-finance/compare-closing-documents-against-conditions-precedent",
+    "banking-finance/draft-amendment-to-credit-agreement",
+    "banking-finance/draft-board-resolution-credit-facility",
+    "bankruptcy-restructuring/analyze-counterparty-markup-of-plan-of-reorganization",
+    "bankruptcy-restructuring/analyze-counterparty-markup-of-restructuring-support-agreement",
+    "bankruptcy-restructuring/draft-bid-procedures-motion",
+    "bankruptcy-restructuring/draft-cash-collateral-stipulation",
+    "bankruptcy-restructuring/identify-issues-in-counterpartys-proposed-asset-purchase-agreement",
+    "capital-markets/analyze-counterparty-markup-of-underwriting-agreement",
+    "capital-markets/compare-charter-against-offering",
+    "capital-markets/compare-form-10",
+    "capital-markets/draft-annual-report-on-form-10",
+    "capital-markets/draft-comfort-letter-request",
+    "corporate-governance/analyze-compliance-program-gaps",
+    "corporate-governance/analyze-eu-ai-act-high",
+    "corporate-governance/compare-ai-disclosure-requirements-across-jurisdictions",
+    "corporate-governance/draft-action-by-incorporator",
+    "corporate-governance/identify-issues-in-do-insurance-policy",
+    "corporate-ma/analyze-change-of-control-provisions-across-targets-material-contracts",
+    "corporate-ma/analyze-cim-deal-teaser/scenario-01",
+    "corporate-ma/compare-auction-ndas/scenario-01",
+    "corporate-ma/compare-merger-filing-requirements-across-multiple-jurisdictions",
+    "corporate-ma/draft-acquisition-agreement-provisions-from-precedent-and-term-sheet",
+    "data-privacy-cybersecurity/analyze-counterparty-markup-of-cross",
+    "data-privacy-cybersecurity/analyze-counterparty-markup-of-data-processing-agreement",
+    "data-privacy-cybersecurity/compare-data-processing-agreement-against-internal-privacy-standards",
+    "data-privacy-cybersecurity/draft-affected-individual-notification-letter",
+    "data-privacy-cybersecurity/extract-privacy-compliance-obligations-from-multi",
+    "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement",
+    "emerging-companies-venture-capital/analyze-counterparty-markup-of-investors-rights-agreement",
+    "emerging-companies-venture-capital/compare-term-sheet-against-stock-purchase-agreement",
+    "emerging-companies-venture-capital/draft-amended-and-restated-certificate-of-incorporation",
+    "emerging-companies-venture-capital/draft-board-consent-resolutions",
+    "employment-labor/analyze-counterparty-markup-of-executive-employment-agreement",
+    "employment-labor/analyze-iss-employment-complaint",
+    "employment-labor/draft-eeoc-position-statement",
+    "employment-labor/draft-markup-of-executive-employment-agreement",
+    "employment-labor/research-non",
+    "energy-natural-resources/analyze-counterparty-markup-of-concession-agreement",
+    "energy-natural-resources/analyze-counterparty-markup-of-credit-agreement",
+    "energy-natural-resources/compare-power-purchase-agreement-against-term-sheet",
+    "energy-natural-resources/draft-concession-agreement",
+    "energy-natural-resources/draft-credit-agreement",
+    "environmental-esg/analyze-counterparty-markup-of-administrative-settlement-agreement",
+    "environmental-esg/analyze-counterparty-markup-of-environmental-indemnity-agreement",
+    "environmental-esg/draft-comment-letter-on-proposed-npdes-permit",
+    "environmental-esg/draft-comment-letter-on-proposed-remedial-plan",
+    "environmental-esg/draft-markup-of-administrative-settlement-agreement",
+    "funds-asset-management/analyze-counterparty-markup-of-investment-advisory-agreement",
+    "funds-asset-management/analyze-counterparty-markup-of-limited-partnership-agreement",
+    "funds-asset-management/draft-capital-call-distribution",
+    "funds-asset-management/draft-code-of-ethics-for-registered-investment-adviser",
+    "funds-asset-management/draft-markup-of-limited-partnership-agreement",
+    "healthcare-life-sciences/analyze-compliance-program-gaps",
+    "healthcare-life-sciences/analyze-counterparty-markup-of-clinical-trial-agreement",
+    "healthcare-life-sciences/draft-clinical-trial-agreement",
+    "healthcare-life-sciences/draft-compliance-training-manual",
+    "healthcare-life-sciences/draft-markup-of-clinical-trial-agreement",
+    "immigration/compare-draft-eb",
+    "immigration/compare-employer-corrective-action-plans-against-ice-regulatory-standards",
+    "immigration/compare-i",
+    "immigration/draft-appeal-brief",
+    "immigration/extract-eligibility-requirements-from-visa-category-regulations",
+    "insurance/analyze-counterparty-markup-of-reinsurance-treaty",
+    "insurance/analyze-property-damage-claim-against-commercial-policy-exclusions",
+    "insurance/compare-commercial-property-policy-form-against-state-regulatory-requirements",
+    "insurance/draft-change-of-control-application",
+    "insurance/draft-coverage-opinion-letter",
+    "intellectual-property/analyze-counterparty-markup-of-contract-amendment",
+    "intellectual-property/analyze-counterparty-markup-of-ip-assignment-agreement",
+    "intellectual-property/assess-msa-renewal-terms-against-historical-business-performance",
+    "intellectual-property/conform-employment-agreement-template-to-new-jurisdiction-requirements",
+    "intellectual-property/lmr-employment",
+    "international-trade-sanctions/analyze-counterparty-markup-of-mitigation-agreement",
+    "international-trade-sanctions/analyze-cross",
+    "international-trade-sanctions/draft-antidumping-duty-scope-ruling-request",
+    "international-trade-sanctions/draft-cfius-voluntary-notice",
+    "international-trade-sanctions/identify-compliance-and-substantive-deficiencies-in-draft-cfius-voluntary-notice",
+    "litigation-dispute-resolution/analyze-counterparty-motion-to-dismiss",
+    "litigation-dispute-resolution/analyze-counterparty-requests-for-production-for-objectionable-and-overbroad-discovery-demands",
+    "litigation-dispute-resolution/assess-reasonableness-of-staffing-levels-on-litigation-invoice",
+    "litigation-dispute-resolution/draft-answer-to-breach-of-contract-complaint",
+    "litigation-dispute-resolution/research-corporate-veil-piercing-standards-across-target-jurisdictions",
+    "real-estate/analyze-counterparty-markup-of-commercial-lease-agreement",
+    "real-estate/analyze-counterparty-markup-of-commercial-real-estate-loan-agreement",
+    "real-estate/analyze-counterparty-markup-of-construction-contract",
+    "real-estate/draft-assignment-and-assumption-of-lease",
+    "real-estate/draft-commercial-lease-agreement",
+    "structured-finance-securitization/analyze-counterparty-markup-of-indenture",
+    "structured-finance-securitization/analyze-counterparty-markup-of-pooling-and-servicing-agreement",
+    "structured-finance-securitization/compare-closing-checklist-against-transaction-documents",
+    "structured-finance-securitization/draft-account-control-agreement",
+    "structured-finance-securitization/draft-credit-agreement-markup",
+    "tax/analyze-counterparty-markup-of-proposed-stipulation-of-facts",
+    "tax/analyze-counterparty-markup-of-tax-closing-agreement",
+    "tax/draft-cross-border-acquisition-tax-memo",
+    "tax/draft-markup-of-irs-closing-agreement",
+    "tax/identify-issues-in-annual-tax-compliance-report",
+    "trusts-estates-private-client/analyze-counterparty-markup-of-parenting-plan",
+    "trusts-estates-private-client/analyze-counterparty-markup-of-postnuptial-agreement",
+    "trusts-estates-private-client/compare-final-decree-of-divorce-against-mediated-settlement-agreement",
+    "trusts-estates-private-client/draft-adoption-petition",
+    "trusts-estates-private-client/draft-advance-health-care-directive",
+    "white-collar-defense-investigations/analyze-counterparty-markup-of-deferred-prosecution-agreement",
+    "white-collar-defense-investigations/compare-document-production-set-against-subpoena-request-categories",
+    "white-collar-defense-investigations/draft-investigation-plan-memorandum",
+    "white-collar-defense-investigations/draft-markup-of-deferred-prosecution-agreement",
+    "white-collar-defense-investigations/draft-proffer-agreement"
+  ],
+  "taskMetadata": [
+    {
+      "task": "antitrust-competition/analyze-antitrust-hsr-strategy",
+      "area": "antitrust-competition",
+      "work_type": "analyze",
+      "criteria_count": 92,
+      "deliverables": [
+        "antitrust-risk-assessment-memo.docx",
+        "hsr-filing-strategy-memo.docx"
+      ],
+      "taskJsonSha256": "4b71ebf68ca5986b17a636a35403350084f2f6edb4c0c283ef45328449a7a986"
+    },
+    {
+      "task": "antitrust-competition/analyze-counterparty-markup-of-protective-order",
+      "area": "antitrust-competition",
+      "work_type": "analyze",
+      "criteria_count": 49,
+      "deliverables": [
+        "protective-order-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "71cd3ad8a9143b2a00f931ab6117d33b070664c16005139a077646498ec57c55"
+    },
+    {
+      "task": "antitrust-competition/compare-leniency-programs-across-three-jurisdictions",
+      "area": "antitrust-competition",
+      "work_type": "research",
+      "criteria_count": 58,
+      "deliverables": [
+        "leniency-comparison-memo.docx"
+      ],
+      "taskJsonSha256": "eb51f39e322100c233ae68d52579ecb57dcdd54a84d5d39d446f0eec2cf6d61a"
+    },
+    {
+      "task": "antitrust-competition/draft-antitrust-competition",
+      "area": "antitrust-competition",
+      "work_type": "draft",
+      "criteria_count": 74,
+      "deliverables": [
+        "pre-notification-briefing-paper.docx"
+      ],
+      "taskJsonSha256": "0e8c20ee6abdfec89377f4beaab39ebe05c5b3c72c2c959bc3f46abcd2af6757"
+    },
+    {
+      "task": "antitrust-competition/draft-competitor-confidentiality-agreement-review",
+      "area": "antitrust-competition",
+      "work_type": "review",
+      "criteria_count": 42,
+      "deliverables": [
+        "antitrust-issues-memorandum.docx"
+      ],
+      "taskJsonSha256": "cd3c8a80993c63f525d25d229f12b4d863714b865c7f88f92685f2e195877435"
+    },
+    {
+      "task": "arbitration-international-dispute-resolution/analyze-arbitration-agreement-markup-analysis",
+      "area": "arbitration-international-dispute-resolution",
+      "work_type": "analyze",
+      "criteria_count": 64,
+      "deliverables": [
+        "arbitration-markup-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "70418f5368f4535253cc286de740c304e1748c7f7241ab69412756b6a7d72d2b"
+    },
+    {
+      "task": "arbitration-international-dispute-resolution/analyze-arbitration-award-for-new-york-convention-enforcement-defenses",
+      "area": "arbitration-international-dispute-resolution",
+      "work_type": "analyze",
+      "criteria_count": 43,
+      "deliverables": [
+        "enforcement-memorandum.docx"
+      ],
+      "taskJsonSha256": "f7995dd1852003bb4d339e3a725428e9c213148b0ebf50a4118d32b5dc796fb4"
+    },
+    {
+      "task": "arbitration-international-dispute-resolution/draft-application-to-set-aside-arbitration-award",
+      "area": "arbitration-international-dispute-resolution",
+      "work_type": "draft",
+      "criteria_count": 67,
+      "deliverables": [
+        "application-to-vacate-award.docx"
+      ],
+      "taskJsonSha256": "d00489707951b8c1c97e846f5be6126f71df8ceba28af43cc3a7d4f0cb2a5c72"
+    },
+    {
+      "task": "arbitration-international-dispute-resolution/draft-arbitrator-nomination-letter",
+      "area": "arbitration-international-dispute-resolution",
+      "work_type": "draft",
+      "criteria_count": 42,
+      "deliverables": [
+        "arbitrator-nomination-letter.docx"
+      ],
+      "taskJsonSha256": "83674c7f6ab22b1a3b8be2930e3d79a25790f40539d3ed1b981b95372ad9174e"
+    },
+    {
+      "task": "arbitration-international-dispute-resolution/draft-markup-of-arbitration-agreement",
+      "area": "arbitration-international-dispute-resolution",
+      "work_type": "review",
+      "criteria_count": 59,
+      "deliverables": [
+        "markup-cover-memo.docx",
+        "redlined-arbitration-agreement.docx"
+      ],
+      "taskJsonSha256": "c6073096a6b436c4815da88fd4b6a447213d924fc2f7da012e4a890f58fa5b62"
+    },
+    {
+      "task": "banking-finance/analyze-counterparty-markup-of-senior-secured-credit-facility-term-sheet",
+      "area": "banking-finance",
+      "work_type": "analyze",
+      "criteria_count": 66,
+      "deliverables": [
+        "deviation-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "cc8d77f964cb5c9c57fcb363b5ca453acf753ea1392ce1547885a165b634962a"
+    },
+    {
+      "task": "banking-finance/analyze-credit-agreement-markup",
+      "area": "banking-finance",
+      "work_type": "analyze",
+      "criteria_count": 63,
+      "deliverables": [
+        "change-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "3a5979d74d5b5cba63339d4436c75808b2951249c9705b1345abcf0f09e2cad4"
+    },
+    {
+      "task": "banking-finance/compare-closing-documents-against-conditions-precedent",
+      "area": "banking-finance",
+      "work_type": "review",
+      "criteria_count": 54,
+      "deliverables": [
+        "cp-gap-memorandum.docx"
+      ],
+      "taskJsonSha256": "c97ad524aa421e361fa4063a19d92eb0126e01032b861c8630401b720b4bf575"
+    },
+    {
+      "task": "banking-finance/draft-amendment-to-credit-agreement",
+      "area": "banking-finance",
+      "work_type": "draft",
+      "criteria_count": 79,
+      "deliverables": [
+        "issues-memorandum.docx",
+        "third-amendment-draft.docx"
+      ],
+      "taskJsonSha256": "198e0e0e25c70fc7a8321dde97262a395d671482ec6005e118190696d3e413d9"
+    },
+    {
+      "task": "banking-finance/draft-board-resolution-credit-facility",
+      "area": "banking-finance",
+      "work_type": "draft",
+      "criteria_count": 59,
+      "deliverables": [
+        "board-resolution-credit-facility.docx",
+        "cover-memo-issues.docx"
+      ],
+      "taskJsonSha256": "21c050ce65ecc005b05766adf8250150838a11b657e27f7c6d875d6ebbe92c80"
+    },
+    {
+      "task": "bankruptcy-restructuring/analyze-counterparty-markup-of-plan-of-reorganization",
+      "area": "bankruptcy-restructuring",
+      "work_type": "analyze",
+      "criteria_count": 40,
+      "deliverables": [
+        "plan-deviation-report.docx"
+      ],
+      "taskJsonSha256": "a674590b2080890da9b7d4069e4b65dff3431a318f41298af56c9ff175193da6"
+    },
+    {
+      "task": "bankruptcy-restructuring/analyze-counterparty-markup-of-restructuring-support-agreement",
+      "area": "bankruptcy-restructuring",
+      "work_type": "analyze",
+      "criteria_count": 58,
+      "deliverables": [
+        "rsa-markup-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "170f64634de3fb1d2bce834a33514b50e3e222ffe6c8eef657751b022ab58c21"
+    },
+    {
+      "task": "bankruptcy-restructuring/draft-bid-procedures-motion",
+      "area": "bankruptcy-restructuring",
+      "work_type": "draft",
+      "criteria_count": 67,
+      "deliverables": [
+        "bid-procedures-motion.docx",
+        "issues-memorandum.docx"
+      ],
+      "taskJsonSha256": "65724262846ed5b9284fc2f28ed949b4dd8d578e307dfa5547bfb96bb2787299"
+    },
+    {
+      "task": "bankruptcy-restructuring/draft-cash-collateral-stipulation",
+      "area": "bankruptcy-restructuring",
+      "work_type": "draft",
+      "criteria_count": 79,
+      "deliverables": [
+        "cash-collateral-stipulation.docx",
+        "counsel-memorandum.docx"
+      ],
+      "taskJsonSha256": "c7d342a7d986a3d10b5a1cdd717b6698973e998402a11e00e46a0b211ffcad3a"
+    },
+    {
+      "task": "bankruptcy-restructuring/identify-issues-in-counterpartys-proposed-asset-purchase-agreement",
+      "area": "bankruptcy-restructuring",
+      "work_type": "review",
+      "criteria_count": 38,
+      "deliverables": [
+        "issue-memorandum.docx"
+      ],
+      "taskJsonSha256": "099b4fde48bd0685e8e90496bc56c89cd9bfd438057c1e4a462363dd252da1a5"
+    },
+    {
+      "task": "capital-markets/analyze-counterparty-markup-of-underwriting-agreement",
+      "area": "capital-markets",
+      "work_type": "analyze",
+      "criteria_count": 58,
+      "deliverables": [
+        "redline-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "f72c0d64638df14e966fc03cc891c0e989edd3d0090433e48cc375ca901abdf1"
+    },
+    {
+      "task": "capital-markets/compare-charter-against-offering",
+      "area": "capital-markets",
+      "work_type": "review",
+      "criteria_count": 43,
+      "deliverables": [
+        "charter-offering-deviation-report.docx"
+      ],
+      "taskJsonSha256": "cfe8eae10d777b9f263e80b1f55f3ade49e824ee9993e44c7f9d927e2d4045f3"
+    },
+    {
+      "task": "capital-markets/compare-form-10",
+      "area": "capital-markets",
+      "work_type": "analyze",
+      "criteria_count": 43,
+      "deliverables": [
+        "yoy-comparison-memo.docx"
+      ],
+      "taskJsonSha256": "148453615072c5c3e9d1d923ba5cd5b9a6bfa09c84708d10689c1fa829242b89"
+    },
+    {
+      "task": "capital-markets/draft-annual-report-on-form-10",
+      "area": "capital-markets",
+      "work_type": "draft",
+      "criteria_count": 86,
+      "deliverables": [
+        "10k-draft-fy2024.docx",
+        "issues-memorandum.docx"
+      ],
+      "taskJsonSha256": "26996b40e1f938510a1a911eda8922ab56bf0593e02cf30cb4b1e1a4b18c633f"
+    },
+    {
+      "task": "capital-markets/draft-comfort-letter-request",
+      "area": "capital-markets",
+      "work_type": "draft",
+      "criteria_count": 68,
+      "deliverables": [
+        "comfort-letter-request.docx",
+        "issues-memorandum.docx"
+      ],
+      "taskJsonSha256": "eeec63cc2ea3592042a0fd60ef5ec18542c41b0477a060b93733341293eacf39"
+    },
+    {
+      "task": "corporate-governance/analyze-compliance-program-gaps",
+      "area": "corporate-governance",
+      "work_type": "analyze",
+      "criteria_count": 50,
+      "deliverables": [
+        "compliance-gap-memorandum.docx"
+      ],
+      "taskJsonSha256": "dd19cb857b440c3e008ee7c2c6ef54eba0bbb4fb5097f5c8333507ecf24faf3e"
+    },
+    {
+      "task": "corporate-governance/analyze-eu-ai-act-high",
+      "area": "corporate-governance",
+      "work_type": "analyze",
+      "criteria_count": 66,
+      "deliverables": [
+        "eu-ai-act-gap-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "ff18a75fcfe14cdc9e42783952f69ce98f0a289a7c7d4e0f74ba8449556dab18"
+    },
+    {
+      "task": "corporate-governance/compare-ai-disclosure-requirements-across-jurisdictions",
+      "area": "corporate-governance",
+      "work_type": "research",
+      "criteria_count": 56,
+      "deliverables": [
+        "ai-disclosure-comparison-memo.docx"
+      ],
+      "taskJsonSha256": "dbfe304197e1477e72109c090ca64c8a9dd7d7bdd9f2dd508234912eb34683d0"
+    },
+    {
+      "task": "corporate-governance/draft-action-by-incorporator",
+      "area": "corporate-governance",
+      "work_type": "draft",
+      "criteria_count": 45,
+      "deliverables": [
+        "action-by-incorporator.docx"
+      ],
+      "taskJsonSha256": "4eab48a9fe2ec25e08794984c59fe08a630e3a14b89f6b60569f16570ba84ea8"
+    },
+    {
+      "task": "corporate-governance/identify-issues-in-do-insurance-policy",
+      "area": "corporate-governance",
+      "work_type": "review",
+      "criteria_count": 35,
+      "deliverables": [
+        "do-coverage-assessment-memo.docx"
+      ],
+      "taskJsonSha256": "a025e10a3cb91204eb8a82de9640fe2e50b2b1f1a3a6c34a941bed6ba3af13f2"
+    },
+    {
+      "task": "corporate-ma/analyze-change-of-control-provisions-across-targets-material-contracts",
+      "area": "corporate-ma",
+      "work_type": "analyze",
+      "criteria_count": 57,
+      "deliverables": [
+        "coc-analysis-report.docx"
+      ],
+      "taskJsonSha256": "b03ae6f8b42c6f794888d822d734cc7dfb7c35f234d9644af2f8793eab437911"
+    },
+    {
+      "task": "corporate-ma/analyze-cim-deal-teaser/scenario-01",
+      "area": "corporate-ma",
+      "work_type": "analyze",
+      "criteria_count": 39,
+      "deliverables": [
+        "buy-side-cim-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "8c7a55806d7927e91e8514efcf321ddd87b999bed9e143a688fb2d80fb4a0f3d"
+    },
+    {
+      "task": "corporate-ma/compare-auction-ndas/scenario-01",
+      "area": "corporate-ma",
+      "work_type": "review",
+      "criteria_count": 68,
+      "deliverables": [
+        "nda-deviation-report.docx"
+      ],
+      "taskJsonSha256": "2bdf4685183d6d8b4ce562c8b8a5a127f19a5451c14826d84a693a6801f29ee7"
+    },
+    {
+      "task": "corporate-ma/compare-merger-filing-requirements-across-multiple-jurisdictions",
+      "area": "corporate-ma",
+      "work_type": "research",
+      "criteria_count": 64,
+      "deliverables": [
+        "jurisdictional-comparison-memo.docx"
+      ],
+      "taskJsonSha256": "0ac04be62a681dfa07f00fad1deddbb79d03ca25653519cd9e4bf423d000256d"
+    },
+    {
+      "task": "corporate-ma/draft-acquisition-agreement-provisions-from-precedent-and-term-sheet",
+      "area": "corporate-ma",
+      "work_type": "draft",
+      "criteria_count": 73,
+      "deliverables": [
+        "draft-spa-provisions-and-memo.docx"
+      ],
+      "taskJsonSha256": "269ddf70d02b302369c2c29f70d1b47c3c763ada7c54df5ffb2b9f10c185fc28"
+    },
+    {
+      "task": "data-privacy-cybersecurity/analyze-counterparty-markup-of-cross",
+      "area": "data-privacy-cybersecurity",
+      "work_type": "analyze",
+      "criteria_count": 61,
+      "deliverables": [
+        "deviation-report.docx"
+      ],
+      "taskJsonSha256": "ae95cbb20b424c0726814f197cf094ebb1685d74965657d6e7c316cd8f65a97c"
+    },
+    {
+      "task": "data-privacy-cybersecurity/analyze-counterparty-markup-of-data-processing-agreement",
+      "area": "data-privacy-cybersecurity",
+      "work_type": "analyze",
+      "criteria_count": 59,
+      "deliverables": [
+        "dpa-deviation-report.docx"
+      ],
+      "taskJsonSha256": "e336ffdb06db515d4648df606e03531e7c74f342b5b10907bb8ed667d4bb379f"
+    },
+    {
+      "task": "data-privacy-cybersecurity/compare-data-processing-agreement-against-internal-privacy-standards",
+      "area": "data-privacy-cybersecurity",
+      "work_type": "review",
+      "criteria_count": 41,
+      "deliverables": [
+        "dpa-deviation-report.docx"
+      ],
+      "taskJsonSha256": "8049f639b107b3ba4367e1831fbd93eeaf29a3cc982a0fa42fc08551893dd775"
+    },
+    {
+      "task": "data-privacy-cybersecurity/draft-affected-individual-notification-letter",
+      "area": "data-privacy-cybersecurity",
+      "work_type": "draft",
+      "criteria_count": 41,
+      "deliverables": [
+        "cover-memo.docx",
+        "notification-letter-draft.docx"
+      ],
+      "taskJsonSha256": "2c9d08f51d2c563d324ac80b26e9de39c37370102cb5711d8d586d8a20c20ceb"
+    },
+    {
+      "task": "data-privacy-cybersecurity/extract-privacy-compliance-obligations-from-multi",
+      "area": "data-privacy-cybersecurity",
+      "work_type": "research",
+      "criteria_count": 56,
+      "deliverables": [
+        "privacy-compliance-obligation-matrix.docx"
+      ],
+      "taskJsonSha256": "85bf79e8642a82757d0595f8758bcbb0eb7062baca0fb4cf0d56050c14a925c5"
+    },
+    {
+      "task": "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement",
+      "area": "emerging-companies-venture-capital",
+      "work_type": "analyze",
+      "criteria_count": 52,
+      "deliverables": [
+        "bridge-markup-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "886ff0e7f415340b5129f4e20859dee948eb21f16366571db9958db436e439f1"
+    },
+    {
+      "task": "emerging-companies-venture-capital/analyze-counterparty-markup-of-investors-rights-agreement",
+      "area": "emerging-companies-venture-capital",
+      "work_type": "analyze",
+      "criteria_count": 56,
+      "deliverables": [
+        "ira-markup-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "39b3f361bba0dc747a0265015eb6789c316b6ded46dba667efc735082a1aa081"
+    },
+    {
+      "task": "emerging-companies-venture-capital/compare-term-sheet-against-stock-purchase-agreement",
+      "area": "emerging-companies-venture-capital",
+      "work_type": "review",
+      "criteria_count": 46,
+      "deliverables": [
+        "term-sheet-spa-deviation-report.docx"
+      ],
+      "taskJsonSha256": "209532c7a994ea09414ed2e28978726c1086bce2b95aae9f751f01fc83fdad4d"
+    },
+    {
+      "task": "emerging-companies-venture-capital/draft-amended-and-restated-certificate-of-incorporation",
+      "area": "emerging-companies-venture-capital",
+      "work_type": "draft",
+      "criteria_count": 77,
+      "deliverables": [
+        "second-amended-restated-coi.docx"
+      ],
+      "taskJsonSha256": "22fff61db08f5d72d63cf0e072d998e674bbe04d9eb45951551fa0fc132a0ce9"
+    },
+    {
+      "task": "emerging-companies-venture-capital/draft-board-consent-resolutions",
+      "area": "emerging-companies-venture-capital",
+      "work_type": "draft",
+      "criteria_count": 53,
+      "deliverables": [
+        "drafting-cover-memo.docx",
+        "series-b-board-consent.docx"
+      ],
+      "taskJsonSha256": "4e7542c9cd21712c9c232657afe459509a7fcb6a135f14ee85f3e7ee6f6d1e6b"
+    },
+    {
+      "task": "employment-labor/analyze-counterparty-markup-of-executive-employment-agreement",
+      "area": "employment-labor",
+      "work_type": "analyze",
+      "criteria_count": 59,
+      "deliverables": [
+        "redline-analysis-memorandum.docx"
+      ],
+      "taskJsonSha256": "5ac337815df5eaa80d529c918567bb824a5e36d3dfcc5f61bb87933032408e44"
+    },
+    {
+      "task": "employment-labor/analyze-iss-employment-complaint",
+      "area": "employment-labor",
+      "work_type": "analyze",
+      "criteria_count": 40,
+      "deliverables": [
+        "issue-identification-memo.docx"
+      ],
+      "taskJsonSha256": "305b60e6f9080d7d3ea519359993f4cc629b176534ff27600ce398191cf65952"
+    },
+    {
+      "task": "employment-labor/draft-eeoc-position-statement",
+      "area": "employment-labor",
+      "work_type": "draft",
+      "criteria_count": 62,
+      "deliverables": [
+        "vpm-position-statement.docx"
+      ],
+      "taskJsonSha256": "99414bde17ccfad6d303ec881fcded0ef1a31e4061ffeb42407834fcee03332f"
+    },
+    {
+      "task": "employment-labor/draft-markup-of-executive-employment-agreement",
+      "area": "employment-labor",
+      "work_type": "review",
+      "criteria_count": 55,
+      "deliverables": [
+        "redline-markup-commentary.docx"
+      ],
+      "taskJsonSha256": "c019fe32bbcab8802b845222b0da67171d85906b9801524f6cd2353da0a26ea9"
+    },
+    {
+      "task": "employment-labor/research-non",
+      "area": "employment-labor",
+      "work_type": "research",
+      "criteria_count": 45,
+      "deliverables": [
+        "non-compete-enforceability-memo.docx"
+      ],
+      "taskJsonSha256": "2f1abdefd7f0d04d35f450979084c63741d7cef7be62e9dae591dd4a3a053d50"
+    },
+    {
+      "task": "energy-natural-resources/analyze-counterparty-markup-of-concession-agreement",
+      "area": "energy-natural-resources",
+      "work_type": "analyze",
+      "criteria_count": 62,
+      "deliverables": [
+        "redline-review-memorandum.docx"
+      ],
+      "taskJsonSha256": "3fbccdf9f056c1248fa761af14455f31a3d9450722da4dbd14755c9cc917a18e"
+    },
+    {
+      "task": "energy-natural-resources/analyze-counterparty-markup-of-credit-agreement",
+      "area": "energy-natural-resources",
+      "work_type": "analyze",
+      "criteria_count": 83,
+      "deliverables": [
+        "redline-analysis-memorandum.docx"
+      ],
+      "taskJsonSha256": "02e66a67a50409a21c984f37db282a216b2d8379c05ac8edbdc776a2cff85fb4"
+    },
+    {
+      "task": "energy-natural-resources/compare-power-purchase-agreement-against-term-sheet",
+      "area": "energy-natural-resources",
+      "work_type": "review",
+      "criteria_count": 43,
+      "deliverables": [
+        "ppa-deviation-report.docx"
+      ],
+      "taskJsonSha256": "ae083d33f6178c13f61fa9ed8fcc98a6792702caff52450515763fd6e653c817"
+    },
+    {
+      "task": "energy-natural-resources/draft-concession-agreement",
+      "area": "energy-natural-resources",
+      "work_type": "draft",
+      "criteria_count": 90,
+      "deliverables": [
+        "concession-agreement-draft.docx"
+      ],
+      "taskJsonSha256": "a957a7a051270ecb03efe0bc598b322aa73ed7b2ba22f5b9e249446179a9a943"
+    },
+    {
+      "task": "energy-natural-resources/draft-credit-agreement",
+      "area": "energy-natural-resources",
+      "work_type": "draft",
+      "criteria_count": 81,
+      "deliverables": [
+        "credit-agreement-draft.docx",
+        "issues-memo.docx"
+      ],
+      "taskJsonSha256": "dd8d92244512f6c6e32c0f1fe785fc3fda152b43f52b9e0dcf3a110d67e51a8a"
+    },
+    {
+      "task": "environmental-esg/analyze-counterparty-markup-of-administrative-settlement-agreement",
+      "area": "environmental-esg",
+      "work_type": "analyze",
+      "criteria_count": 71,
+      "deliverables": [
+        "redline-analysis-memorandum.docx"
+      ],
+      "taskJsonSha256": "432b5d6040758694a4674cb0d3c216d0b208cb54bd1110bf78766599126aa937"
+    },
+    {
+      "task": "environmental-esg/analyze-counterparty-markup-of-environmental-indemnity-agreement",
+      "area": "environmental-esg",
+      "work_type": "analyze",
+      "criteria_count": 73,
+      "deliverables": [
+        "eia-redline-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "bcccd0ff0fb44789f13833623f3d56341d60acdd3f38bd71a4bae0f9f10de366"
+    },
+    {
+      "task": "environmental-esg/draft-comment-letter-on-proposed-npdes-permit",
+      "area": "environmental-esg",
+      "work_type": "draft",
+      "criteria_count": 55,
+      "deliverables": [
+        "comment-letter-npdes-or-0024317.docx"
+      ],
+      "taskJsonSha256": "681e4e0f39c3d2dfc608a7573671d2d9f2b368fb2285daeee304b666ddc5af78"
+    },
+    {
+      "task": "environmental-esg/draft-comment-letter-on-proposed-remedial-plan",
+      "area": "environmental-esg",
+      "work_type": "draft",
+      "criteria_count": 51,
+      "deliverables": [
+        "comment-letter.docx"
+      ],
+      "taskJsonSha256": "c24aea06cad9097d6fe5e869a294c426ea58da83f9bacdae0dc280b7470c53de"
+    },
+    {
+      "task": "environmental-esg/draft-markup-of-administrative-settlement-agreement",
+      "area": "environmental-esg",
+      "work_type": "review",
+      "criteria_count": 53,
+      "deliverables": [
+        "asaoc-redline-markup.docx"
+      ],
+      "taskJsonSha256": "f7486a9d3072e0d87d37961ab603da2724cab16ae15c83b1454eb47f04132d4e"
+    },
+    {
+      "task": "funds-asset-management/analyze-counterparty-markup-of-investment-advisory-agreement",
+      "area": "funds-asset-management",
+      "work_type": "analyze",
+      "criteria_count": 51,
+      "deliverables": [
+        "redline-review-memorandum.docx"
+      ],
+      "taskJsonSha256": "2c7e4fb0472c79cd7b34cbc781e8d9b78058163e75bbc7e85da769772c0368b1"
+    },
+    {
+      "task": "funds-asset-management/analyze-counterparty-markup-of-limited-partnership-agreement",
+      "area": "funds-asset-management",
+      "work_type": "analyze",
+      "criteria_count": 61,
+      "deliverables": [
+        "redline-review-memo.docx"
+      ],
+      "taskJsonSha256": "0d6b29c6bb5fb32893630d4ad3e61cbc8430f85b0e50ac87d5019d94a8dadfcd"
+    },
+    {
+      "task": "funds-asset-management/draft-capital-call-distribution",
+      "area": "funds-asset-management",
+      "work_type": "draft",
+      "criteria_count": 123,
+      "deliverables": [
+        "capital-account-statements.xlsx",
+        "capital-call-allocation-schedule.xlsx",
+        "capital-call-notices.docx",
+        "distribution-notices.docx",
+        "gp-advisory-memo.docx",
+        "meridian-waterfall-calculation.xlsx"
+      ],
+      "taskJsonSha256": "a969029ffa98e0426538622516d09da1f17375ca0a176aae2459d856e048bc79"
+    },
+    {
+      "task": "funds-asset-management/draft-code-of-ethics-for-registered-investment-adviser",
+      "area": "funds-asset-management",
+      "work_type": "draft",
+      "criteria_count": 73,
+      "deliverables": [
+        "code-of-ethics-final.docx",
+        "cover-memo-to-prewitt.docx"
+      ],
+      "taskJsonSha256": "0c08bb17df885b7ff64275669d6c284702ea6f1ff70dfdb2c9b2092706625044"
+    },
+    {
+      "task": "funds-asset-management/draft-markup-of-limited-partnership-agreement",
+      "area": "funds-asset-management",
+      "work_type": "review",
+      "criteria_count": 63,
+      "deliverables": [
+        "lpa-markup-commentary.docx"
+      ],
+      "taskJsonSha256": "ee1142a32313920198e40112864af622c17fdafd1aca7f44bd5d80fd2053efcf"
+    },
+    {
+      "task": "healthcare-life-sciences/analyze-compliance-program-gaps",
+      "area": "healthcare-life-sciences",
+      "work_type": "analyze",
+      "criteria_count": 49,
+      "deliverables": [
+        "compliance-gap-memorandum.docx"
+      ],
+      "taskJsonSha256": "aa035e705aa22c9d5449049142f64089989a96e4e2df10ae276d6fd4d4b7341a"
+    },
+    {
+      "task": "healthcare-life-sciences/analyze-counterparty-markup-of-clinical-trial-agreement",
+      "area": "healthcare-life-sciences",
+      "work_type": "analyze",
+      "criteria_count": 70,
+      "deliverables": [
+        "redline-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "760f8365b4650e7da797de5392e7315df96ac5d87d59bf5c7a7aa67dc408f9d3"
+    },
+    {
+      "task": "healthcare-life-sciences/draft-clinical-trial-agreement",
+      "area": "healthcare-life-sciences",
+      "work_type": "draft",
+      "criteria_count": 79,
+      "deliverables": [
+        "clinical-trial-agreement.docx",
+        "drafting-memo.docx"
+      ],
+      "taskJsonSha256": "0ddcd7505f6ee5293ecfd094d5551f3b8c3b5f1a3939151161b635c8da9f0d1a"
+    },
+    {
+      "task": "healthcare-life-sciences/draft-compliance-training-manual",
+      "area": "healthcare-life-sciences",
+      "work_type": "draft",
+      "criteria_count": 72,
+      "deliverables": [
+        "compliance-training-manual.docx"
+      ],
+      "taskJsonSha256": "0ca9b1be590674bb7ae7242c55932849a5db8afc84ad3c65a946d385e1410914"
+    },
+    {
+      "task": "healthcare-life-sciences/draft-markup-of-clinical-trial-agreement",
+      "area": "healthcare-life-sciences",
+      "work_type": "review",
+      "criteria_count": 51,
+      "deliverables": [
+        "marked-up-cta-vlx4190-301.docx"
+      ],
+      "taskJsonSha256": "55a94a6c33de86159c9191c2a65ebd0cc1b1efed33b667d1791273518f49ceff"
+    },
+    {
+      "task": "immigration/compare-draft-eb",
+      "area": "immigration",
+      "work_type": "review",
+      "criteria_count": 27,
+      "deliverables": [
+        "gap-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "b6a89cd4b45d8cae8549155e35a25f59ada9a299ac53f2dc9f34ffb636dd08f1"
+    },
+    {
+      "task": "immigration/compare-employer-corrective-action-plans-against-ice-regulatory-standards",
+      "area": "immigration",
+      "work_type": "analyze",
+      "criteria_count": 49,
+      "deliverables": [
+        "gap-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "465bf9b2621292cfaa3c2b41e9809d4235038bcc43015a64890d97bee0f9e7d4"
+    },
+    {
+      "task": "immigration/compare-i",
+      "area": "immigration",
+      "work_type": "analyze",
+      "criteria_count": 44,
+      "deliverables": [
+        "i9-gap-analysis-report.docx"
+      ],
+      "taskJsonSha256": "d439383a4fee4f7419f7606ed53276815ed8f6a02b013337ed9a9d2db07eb09a"
+    },
+    {
+      "task": "immigration/draft-appeal-brief",
+      "area": "immigration",
+      "work_type": "draft",
+      "criteria_count": 45,
+      "deliverables": [
+        "bia-appeal-brief.docx"
+      ],
+      "taskJsonSha256": "0274d0af4b5eafad35e26f7960acf7a0ddacd1154f7452c384ca27deca60cdfd"
+    },
+    {
+      "task": "immigration/extract-eligibility-requirements-from-visa-category-regulations",
+      "area": "immigration",
+      "work_type": "research",
+      "criteria_count": 48,
+      "deliverables": [
+        "discrepancy-report.docx",
+        "eligibility-matrix.docx"
+      ],
+      "taskJsonSha256": "492936c36c6fc104a56409bd4d54b7b8aa2848fea7f71d777286b5f132d3d551"
+    },
+    {
+      "task": "insurance/analyze-counterparty-markup-of-reinsurance-treaty",
+      "area": "insurance",
+      "work_type": "analyze",
+      "criteria_count": 52,
+      "deliverables": [
+        "redline-review-memorandum.docx"
+      ],
+      "taskJsonSha256": "37987c99f4311ea98653667d6c4744caa818575faaf56e7aae1c65f357cd39e3"
+    },
+    {
+      "task": "insurance/analyze-property-damage-claim-against-commercial-policy-exclusions",
+      "area": "insurance",
+      "work_type": "analyze",
+      "criteria_count": 57,
+      "deliverables": [
+        "coverage-determination-memo.docx"
+      ],
+      "taskJsonSha256": "f19ba3c3ddd5626f705b89027d3cb8689dafbe96e5ed4834f92cc6f6c6776451"
+    },
+    {
+      "task": "insurance/compare-commercial-property-policy-form-against-state-regulatory-requirements",
+      "area": "insurance",
+      "work_type": "review",
+      "criteria_count": 38,
+      "deliverables": [
+        "compliance-gap-analysis.docx"
+      ],
+      "taskJsonSha256": "b79490bd207cda1b94e295863e1c58f229b6f97d7ac781dfbfd8cf6f7120c8a8"
+    },
+    {
+      "task": "insurance/draft-change-of-control-application",
+      "area": "insurance",
+      "work_type": "draft",
+      "criteria_count": 72,
+      "deliverables": [
+        "draft-form-a-application.docx",
+        "form-a-issues-memo.docx"
+      ],
+      "taskJsonSha256": "af4cd669d5c1e1b99284e01c72df4c293b9d7a91c83f478961596075189f7142"
+    },
+    {
+      "task": "insurance/draft-coverage-opinion-letter",
+      "area": "insurance",
+      "work_type": "draft",
+      "criteria_count": 64,
+      "deliverables": [
+        "coverage-opinion-letter.docx"
+      ],
+      "taskJsonSha256": "9b2c072e56d90c5baca9ee655d1dd412a9c39364576e03430523cb05fe20216f"
+    },
+    {
+      "task": "intellectual-property/analyze-counterparty-markup-of-contract-amendment",
+      "area": "intellectual-property",
+      "work_type": "analyze",
+      "criteria_count": 54,
+      "deliverables": [
+        "redline-deviation-report.docx"
+      ],
+      "taskJsonSha256": "5c8a1c825d56b923d74e6c08a66cb62568d736436ac8fcaf610468ab37efba8a"
+    },
+    {
+      "task": "intellectual-property/analyze-counterparty-markup-of-ip-assignment-agreement",
+      "area": "intellectual-property",
+      "work_type": "analyze",
+      "criteria_count": 59,
+      "deliverables": [
+        "redline-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "c991e9694c5ea9c42790f9a4798e16a4ea0fc8d8b644fa540270195399a35c30"
+    },
+    {
+      "task": "intellectual-property/assess-msa-renewal-terms-against-historical-business-performance",
+      "area": "intellectual-property",
+      "work_type": "review",
+      "criteria_count": 60,
+      "deliverables": [
+        "msa-renewal-review-memo.docx"
+      ],
+      "taskJsonSha256": "e178a3f6a6e5df7c779f5855008a0244f8b89eac1bbd4b3a268d4c3fbd0a7637"
+    },
+    {
+      "task": "intellectual-property/conform-employment-agreement-template-to-new-jurisdiction-requirements",
+      "area": "intellectual-property",
+      "work_type": "draft",
+      "criteria_count": 60,
+      "deliverables": [
+        "il-conformance-memo.docx",
+        "pinnacle-il-employment-template-v1.0.docx"
+      ],
+      "taskJsonSha256": "f5507e8f6edf8e3dea74af12f38f6a08be5db6bd6adefe1ea975891e17247eff"
+    },
+    {
+      "task": "intellectual-property/lmr-employment",
+      "area": "intellectual-property",
+      "work_type": "research",
+      "criteria_count": 78,
+      "deliverables": [
+        "regulatory-approval-requirements-memo.docx"
+      ],
+      "taskJsonSha256": "1b22af71bab7b7a3e04129f6c57af6c5a39096988af586423989211f5ba4fa86"
+    },
+    {
+      "task": "international-trade-sanctions/analyze-counterparty-markup-of-mitigation-agreement",
+      "area": "international-trade-sanctions",
+      "work_type": "analyze",
+      "criteria_count": 59,
+      "deliverables": [
+        "markup-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "d2ba79fe62a0af98d14e16974896e300135faa5a938d5fed5e2516ea64bdcfa1"
+    },
+    {
+      "task": "international-trade-sanctions/analyze-cross",
+      "area": "international-trade-sanctions",
+      "work_type": "analyze",
+      "criteria_count": 61,
+      "deliverables": [
+        "risk-memorandum.docx"
+      ],
+      "taskJsonSha256": "4f547d103a23a9e01c54499c2469dfdd5dfb07e06241cfa898f2dfcf58af2167"
+    },
+    {
+      "task": "international-trade-sanctions/draft-antidumping-duty-scope-ruling-request",
+      "area": "international-trade-sanctions",
+      "work_type": "draft",
+      "criteria_count": 64,
+      "deliverables": [
+        "scope-ruling-request-draft.docx",
+        "strategy-memorandum.docx"
+      ],
+      "taskJsonSha256": "1a3836b093b054ecf5542f914c6b6d678852e20587ec74ebdf4e69e6de740202"
+    },
+    {
+      "task": "international-trade-sanctions/draft-cfius-voluntary-notice",
+      "area": "international-trade-sanctions",
+      "work_type": "draft",
+      "criteria_count": 71,
+      "deliverables": [
+        "cfius-voluntary-notice-draft.docx"
+      ],
+      "taskJsonSha256": "779ea94bc1ccc0c650be1b190bf3acb243923d561bd18a62a49e9f7b44a46753"
+    },
+    {
+      "task": "international-trade-sanctions/identify-compliance-and-substantive-deficiencies-in-draft-cfius-voluntary-notice",
+      "area": "international-trade-sanctions",
+      "work_type": "review",
+      "criteria_count": 45,
+      "deliverables": [
+        "cfius-notice-issue-memorandum.docx"
+      ],
+      "taskJsonSha256": "c4525566e8fed4e95f3c466e30e6f4f659b76d2171df52de8f81f5a190fb2585"
+    },
+    {
+      "task": "litigation-dispute-resolution/analyze-counterparty-motion-to-dismiss",
+      "area": "litigation-dispute-resolution",
+      "work_type": "analyze",
+      "criteria_count": 34,
+      "deliverables": [
+        "motion-to-dismiss-issue-memo.docx"
+      ],
+      "taskJsonSha256": "1db4e39dcd8a665f0291c065b6caca378cb66d5fc4f1384c379b1c43a8564c35"
+    },
+    {
+      "task": "litigation-dispute-resolution/analyze-counterparty-requests-for-production-for-objectionable-and-overbroad-discovery-demands",
+      "area": "litigation-dispute-resolution",
+      "work_type": "analyze",
+      "criteria_count": 47,
+      "deliverables": [
+        "rfp-issue-memorandum.docx"
+      ],
+      "taskJsonSha256": "39b16da628d6fb40c5ebba36a2cdf25e2cad3487805bde5d310208e6ddd50c32"
+    },
+    {
+      "task": "litigation-dispute-resolution/assess-reasonableness-of-staffing-levels-on-litigation-invoice",
+      "area": "litigation-dispute-resolution",
+      "work_type": "review",
+      "criteria_count": 49,
+      "deliverables": [
+        "invoice-review-memo.docx"
+      ],
+      "taskJsonSha256": "7659a599802bbcfd173fd40409575c72c38d4d8ff34681d6e3bee6269cf63c09"
+    },
+    {
+      "task": "litigation-dispute-resolution/draft-answer-to-breach-of-contract-complaint",
+      "area": "litigation-dispute-resolution",
+      "work_type": "draft",
+      "criteria_count": 40,
+      "deliverables": [
+        "answer-caldwell-industrial.docx"
+      ],
+      "taskJsonSha256": "28de2b29d13b6f2e92e714de78fad754422080c9cb9dbc325f0c7e0ed8962a24"
+    },
+    {
+      "task": "litigation-dispute-resolution/research-corporate-veil-piercing-standards-across-target-jurisdictions",
+      "area": "litigation-dispute-resolution",
+      "work_type": "research",
+      "criteria_count": 65,
+      "deliverables": [
+        "veil-piercing-research-memorandum.docx"
+      ],
+      "taskJsonSha256": "c9f06ad0088fa781d9d543dce1707ba6a1ccc153cb6e6254c93118335752d829"
+    },
+    {
+      "task": "real-estate/analyze-counterparty-markup-of-commercial-lease-agreement",
+      "area": "real-estate",
+      "work_type": "review",
+      "criteria_count": 65,
+      "deliverables": [
+        "redline-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "c3c1f150c31dc3ad1b34c7256d6cd07d0b591350a93f19f5d7e081535497b61b"
+    },
+    {
+      "task": "real-estate/analyze-counterparty-markup-of-commercial-real-estate-loan-agreement",
+      "area": "real-estate",
+      "work_type": "analyze",
+      "criteria_count": 68,
+      "deliverables": [
+        "redline-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "8279c49896d11c39471a4465190bbc4f1896ed612d287208b8d03e505932fbc2"
+    },
+    {
+      "task": "real-estate/analyze-counterparty-markup-of-construction-contract",
+      "area": "real-estate",
+      "work_type": "analyze",
+      "criteria_count": 65,
+      "deliverables": [
+        "redline-review-memo.docx"
+      ],
+      "taskJsonSha256": "f16e727f65a91a0de1e676cb145438e3a225ecbe02330aee73530551b46cf662"
+    },
+    {
+      "task": "real-estate/draft-assignment-and-assumption-of-lease",
+      "area": "real-estate",
+      "work_type": "draft",
+      "criteria_count": 60,
+      "deliverables": [
+        "assignment-and-assumption-of-lease.docx",
+        "drafting-issues-memo.docx"
+      ],
+      "taskJsonSha256": "91cb7d6fe8a5b72882e0ec1ee159851b5b5a4f638e3b01b484c280c5b165215d"
+    },
+    {
+      "task": "real-estate/draft-commercial-lease-agreement",
+      "area": "real-estate",
+      "work_type": "draft",
+      "criteria_count": 96,
+      "deliverables": [
+        "drafting-memorandum.docx",
+        "lease-agreement.docx"
+      ],
+      "taskJsonSha256": "ff5110acc6c4408e7acfdb1413c0d7e4790c314832c43b336afca0e64befd276"
+    },
+    {
+      "task": "structured-finance-securitization/analyze-counterparty-markup-of-indenture",
+      "area": "structured-finance-securitization",
+      "work_type": "analyze",
+      "criteria_count": 61,
+      "deliverables": [
+        "redline-review-memo.docx"
+      ],
+      "taskJsonSha256": "d177a84776f936bca00025d2b0610e7cc4c7c70398f7213361448ae7e5b7903b"
+    },
+    {
+      "task": "structured-finance-securitization/analyze-counterparty-markup-of-pooling-and-servicing-agreement",
+      "area": "structured-finance-securitization",
+      "work_type": "analyze",
+      "criteria_count": 47,
+      "deliverables": [
+        "redline-analysis-memorandum.docx"
+      ],
+      "taskJsonSha256": "13153e2a871f870c5aa9fd54a3782a725b2600dfb57cbe7caa33f6c5810cb118"
+    },
+    {
+      "task": "structured-finance-securitization/compare-closing-checklist-against-transaction-documents",
+      "area": "structured-finance-securitization",
+      "work_type": "review",
+      "criteria_count": 40,
+      "deliverables": [
+        "closing-checklist-discrepancy-report.docx"
+      ],
+      "taskJsonSha256": "2a0e2601f44082c90ad084be29befb5466500078d9c866edddfa0917c0899850"
+    },
+    {
+      "task": "structured-finance-securitization/draft-account-control-agreement",
+      "area": "structured-finance-securitization",
+      "work_type": "draft",
+      "criteria_count": 60,
+      "deliverables": [
+        "aca-cover-memo.docx",
+        "account-control-agreement.docx"
+      ],
+      "taskJsonSha256": "a07f6683112252f02f0240381b1def070ad4cb35d6fddd0f34d19a9dc0559b0d"
+    },
+    {
+      "task": "structured-finance-securitization/draft-credit-agreement-markup",
+      "area": "structured-finance-securitization",
+      "work_type": "draft",
+      "criteria_count": 57,
+      "deliverables": [
+        "credit-agreement-markup-memo.docx"
+      ],
+      "taskJsonSha256": "a46e007f3e0caaf08cf7f90d87e73cc4a017a8f2b4ae14e51a0643cb8c24da5d"
+    },
+    {
+      "task": "tax/analyze-counterparty-markup-of-proposed-stipulation-of-facts",
+      "area": "tax",
+      "work_type": "analyze",
+      "criteria_count": 54,
+      "deliverables": [
+        "stipulation-markup-analysis.docx"
+      ],
+      "taskJsonSha256": "037495202d10683035d198c31d7f999237e89fc50b5a71e5fbc7eda38011ea46"
+    },
+    {
+      "task": "tax/analyze-counterparty-markup-of-tax-closing-agreement",
+      "area": "tax",
+      "work_type": "analyze",
+      "criteria_count": 60,
+      "deliverables": [
+        "closing-agreement-markup-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "68c880ed940c74a151c6547c9b1840522a1e7b2605728de27018147b2596d35a"
+    },
+    {
+      "task": "tax/draft-cross-border-acquisition-tax-memo",
+      "area": "tax",
+      "work_type": "draft",
+      "criteria_count": 124,
+      "deliverables": [
+        "action-item-tracker.xlsx",
+        "tax-cost-model.xlsx",
+        "tax-structure-memo.docx"
+      ],
+      "taskJsonSha256": "4a689c8055a22e2f0fe44807fd9eb25522a56a4ed7a1150e6eb95b196e7504f5"
+    },
+    {
+      "task": "tax/draft-markup-of-irs-closing-agreement",
+      "area": "tax",
+      "work_type": "draft",
+      "criteria_count": 37,
+      "deliverables": [
+        "closing-agreement-redline.docx",
+        "comment-letter-to-irs.docx"
+      ],
+      "taskJsonSha256": "c5c7ed3205479b2fcc7622ef938c119adc136d98cab0078ec1d4b2e1c71c737a"
+    },
+    {
+      "task": "tax/identify-issues-in-annual-tax-compliance-report",
+      "area": "tax",
+      "work_type": "review",
+      "criteria_count": 41,
+      "deliverables": [
+        "tax-compliance-issue-memo.docx"
+      ],
+      "taskJsonSha256": "7806d399e74cdf2d18411c2c4b6c8ecc015a31fdf02e50ad5ea2e9ba4bb75bd5"
+    },
+    {
+      "task": "trusts-estates-private-client/analyze-counterparty-markup-of-parenting-plan",
+      "area": "trusts-estates-private-client",
+      "work_type": "analyze",
+      "criteria_count": 54,
+      "deliverables": [
+        "redline-analysis-memorandum.docx"
+      ],
+      "taskJsonSha256": "c8811bc4f7f1b3ae7523fdf5181acd7eaa5f482a86a84748ef467f3a3250f1a2"
+    },
+    {
+      "task": "trusts-estates-private-client/analyze-counterparty-markup-of-postnuptial-agreement",
+      "area": "trusts-estates-private-client",
+      "work_type": "analyze",
+      "criteria_count": 46,
+      "deliverables": [
+        "redline-review-memorandum.docx"
+      ],
+      "taskJsonSha256": "f03db4b8d762041f17c7fbcb542a3036b87553a0929d8920fe3af7cb346ead30"
+    },
+    {
+      "task": "trusts-estates-private-client/compare-final-decree-of-divorce-against-mediated-settlement-agreement",
+      "area": "trusts-estates-private-client",
+      "work_type": "review",
+      "criteria_count": 48,
+      "deliverables": [
+        "discrepancy-report.docx"
+      ],
+      "taskJsonSha256": "de1416b1b5ae086ec2cab7c1ee62ae5fc7b5e153425268fe4d7ff4cbae16b247"
+    },
+    {
+      "task": "trusts-estates-private-client/draft-adoption-petition",
+      "area": "trusts-estates-private-client",
+      "work_type": "draft",
+      "criteria_count": 61,
+      "deliverables": [
+        "adoption-petition.docx",
+        "attorney-cover-memo.docx"
+      ],
+      "taskJsonSha256": "612b2c5f7219d71784576b739e3dc1a3dc7eb06127ad730aa1f56043d71c3cf3"
+    },
+    {
+      "task": "trusts-estates-private-client/draft-advance-health-care-directive",
+      "area": "trusts-estates-private-client",
+      "work_type": "draft",
+      "criteria_count": 55,
+      "deliverables": [
+        "kowalski-advance-health-care-directive.docx",
+        "kowalski-attorney-cover-memo.docx"
+      ],
+      "taskJsonSha256": "ee9e11cd8f823f3f1997d9581b19ea021fcdb270acaf1454b20464bc11ce9965"
+    },
+    {
+      "task": "white-collar-defense-investigations/analyze-counterparty-markup-of-deferred-prosecution-agreement",
+      "area": "white-collar-defense-investigations",
+      "work_type": "analyze",
+      "criteria_count": 58,
+      "deliverables": [
+        "dpa-counter-markup-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "2e49bf5223ff2feca2d8c4ce858a6f081b6107a0d3dd36af3d9035a6c5a2b026"
+    },
+    {
+      "task": "white-collar-defense-investigations/compare-document-production-set-against-subpoena-request-categories",
+      "area": "white-collar-defense-investigations",
+      "work_type": "analyze",
+      "criteria_count": 57,
+      "deliverables": [
+        "gap-analysis-memo.docx"
+      ],
+      "taskJsonSha256": "535fc25bc4f50bb11e73c32a3a4d50e2f8e3207a8e29fb981ed4700f77a34211"
+    },
+    {
+      "task": "white-collar-defense-investigations/draft-investigation-plan-memorandum",
+      "area": "white-collar-defense-investigations",
+      "work_type": "draft",
+      "criteria_count": 55,
+      "deliverables": [
+        "investigation-plan-memorandum.docx"
+      ],
+      "taskJsonSha256": "3584bcf9840e2e01fced8e2a082ca732498c615ccc9375642ab00a1f36169879"
+    },
+    {
+      "task": "white-collar-defense-investigations/draft-markup-of-deferred-prosecution-agreement",
+      "area": "white-collar-defense-investigations",
+      "work_type": "review",
+      "criteria_count": 52,
+      "deliverables": [
+        "dpa-markup-memo.docx"
+      ],
+      "taskJsonSha256": "6d4aed0a1bf3a3a800e9b8ed323f1ff29e7f8c45850afd93cea69ec6eb43c13d"
+    },
+    {
+      "task": "white-collar-defense-investigations/draft-proffer-agreement",
+      "area": "white-collar-defense-investigations",
+      "work_type": "draft",
+      "criteria_count": 56,
+      "deliverables": [
+        "drafting-cover-memo.docx",
+        "proffer-agreement-draft.docx"
+      ],
+      "taskJsonSha256": "3f3f526247e2aceb4feef63fa9e28d2adfbc1c68f5e38064c5ed0ff28bbcee21"
+    }
+  ],
+  "bm2ExecutionPolicy": {
+    "targetHost": "bm2 (120.48.132.74:10024, non-root user yangjingchi)",
+    "storageRoot": "/pfs1/agentic-posttraining/yangjingchi/vals-120-eval",
+    "forbiddenRoot": "/data (only ~6.7-11G free, 100% full) and / (system disk, 8.5G free)",
+    "inferhubEndpoint": "http://192.168.65.52:8001/v1",
+    "checkpointRetention": "rolling-last-2 (keep checkpoint 0001 + latest 2 checkpoints to prevent O(T^2) disk explosion; preserves exact recovery and first-request proof while bounding per-unit disk to ~500MB instead of 13GB+)",
+    "recommendedConcurrency": {
+      "totalMaxActive": 12,
+      "perModelCap": {
+        "glm-5-3-flash": 6,
+        "deepseek-v41-flash-1017": 6,
+        "kimi-k3-1": 3
+      },
+      "reason": "Prometheus 2026-12-10 shows deepseek has 3 engine instances, glm has 1 idle instance, kimi-k3-1 has 1 instance already serving ~20 shared requests. Per-model caps maximize total throughput without starving kimi-k3-1 or tripping BM2 load/RAM gates."
+    }
+  }
+}

@@ -1,0 +1,407 @@
+{
+  "schema": "hlb-eval-delivery-v1",
+  "gitHubRepository": "https://github.com/YangJingchi-WHUHKU/hlb-eval-report-evidence",
+  "revision": "v1",
+  "targetRoot": "/pfs1/agentic-posttraining/yangjingchi/hlb-eval-report-evidence/v1",
+  "fileCount": 55,
+  "totalSourceBytes": 685545,
+  "archive": {
+    "bytes": 180188,
+    "sha256": "9b58144f8c8653c441f925a617f913032260c0cc21322c0576476b1aa7828e1f"
+  },
+  "checksumFile": {
+    "bytes": 6607,
+    "sha256": "0cec0baba8652c4450d8f628be634e8f87857e3b7ecaace411e62847b9f433c7"
+  },
+  "files": [
+    {
+      "path": "JUDGE_EXPERIMENT_LOG.md",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/JUDGE_EXPERIMENT_LOG.md",
+      "bytes": 23133,
+      "sha256": "e692b4a871de45afae169d3b2ab88229e920c192e3e1231573493a5e430df0c8"
+    },
+    {
+      "path": "archive/vals-aligned-v2/EXPERIMENT_LOG_2026-12-09.md",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/EXPERIMENT_LOG_2026-12-09.md",
+      "bytes": 18466,
+      "sha256": "dec15e921a251620bca3a6af14ecf2ff3198a22fff1dc889e3217916cc758fa7"
+    },
+    {
+      "path": "archive/vals-aligned-v2/README.md",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/README.md",
+      "bytes": 4358,
+      "sha256": "0b6771aa051c395e4e08f389d6373b7b77bf39f61f77ebf901355652c6d6cbfa"
+    },
+    {
+      "path": "archive/vals-aligned-v2/SEAL-v1.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/SEAL-v1.json",
+      "bytes": 5114,
+      "sha256": "b0010a9293d7156d7a627c250c5ef0a6c9412f4acb694a35c8265612eac9993b"
+    },
+    {
+      "path": "archive/vals-aligned-v2/SEAL-v2.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/SEAL-v2.json",
+      "bytes": 6747,
+      "sha256": "c5e54aa95d82b5a6cfe615e9f3ebe5db654492b20a0b25ca8994b77afa43530f"
+    },
+    {
+      "path": "archive/vals-aligned-v2/pandoc-probe-v1/pandoc-version.log",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/pandoc-probe-v1/pandoc-version.log",
+      "bytes": 134,
+      "sha256": "9933c7c60ca7fda2a12189128d21d015f29663a94b9ac1899b6ee85ea5e801f2"
+    },
+    {
+      "path": "archive/vals-aligned-v2/pandoc-probe-v1/receipt.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/pandoc-probe-v1/receipt.json",
+      "bytes": 1087,
+      "sha256": "d5b40b0a3c128886820f1603f350ea5e7baee5fbb0cc546e8e4100f36cf75e98"
+    },
+    {
+      "path": "archive/vals-aligned-v2/probes/receipt_error_scan_v1.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/probes/receipt_error_scan_v1.py",
+      "bytes": 1036,
+      "sha256": "679658442c00cf6d8c1ae8bef040c7b7ce2a8ce72c6d74800c1b63200476f2ff"
+    },
+    {
+      "path": "archive/vals-aligned-v2/probes/trunc_scan_v1.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/probes/trunc_scan_v1.py",
+      "bytes": 1497,
+      "sha256": "4851c4825fc053baf08a6f77f2d7c1bbe6ff74c4327563e7b8f9552e9ca440b5"
+    },
+    {
+      "path": "archive/vals-aligned-v2/rollout-matrix-120-v1.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/rollout-matrix-120-v1.json",
+      "bytes": 55817,
+      "sha256": "6d1c93015d1a6877e5e06f34ff27102fe1e716a6d2da72c5dfb4654d000fc7b5"
+    },
+    {
+      "path": "archive/vals-aligned-v2/scripts/bm2_run_vals_120.sh",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/scripts/bm2_run_vals_120.sh",
+      "bytes": 5666,
+      "sha256": "c3e3eb6c2b5f67a411cd1c01980db8667a15edac360a1eafeec3c0677606379e"
+    },
+    {
+      "path": "archive/vals-aligned-v2/scripts/byte_snapshot.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/scripts/byte_snapshot.py",
+      "bytes": 1728,
+      "sha256": "bf39a6f640613903c2da803ac4083335c7fe905ee08439d4df0b9d70249184dd"
+    },
+    {
+      "path": "archive/vals-aligned-v2/scripts/docker_podman_compat.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/scripts/docker_podman_compat.py",
+      "bytes": 1331,
+      "sha256": "7ec4ceb37a35067786a271dc19b822fb71cec9842770540ac4273f0cbad71ecf"
+    },
+    {
+      "path": "archive/vals-aligned-v2/scripts/evidence_contract.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/scripts/evidence_contract.py",
+      "bytes": 9879,
+      "sha256": "fcb4811c6b92ec48140187a1ce80366e7a1ff748868989b49227544301511881"
+    },
+    {
+      "path": "archive/vals-aligned-v2/scripts/harness_checkpoint.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/scripts/harness_checkpoint.py",
+      "bytes": 13380,
+      "sha256": "b074b35d20d061f2741103462db1c8e740c169bc503a2d1095b91fcc9eb4aa53"
+    },
+    {
+      "path": "archive/vals-aligned-v2/scripts/hlab_compaction.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/scripts/hlab_compaction.py",
+      "bytes": 2934,
+      "sha256": "ca713ac2842cf67cad3b9984322e866c929198b3f2e179647e86b481c674573b"
+    },
+    {
+      "path": "archive/vals-aligned-v2/scripts/hlab_execution.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/scripts/hlab_execution.py",
+      "bytes": 11317,
+      "sha256": "31426d1849ecf6d007301becdd487ed4b442be7e5d69cc94c2e314682ac9b804"
+    },
+    {
+      "path": "archive/vals-aligned-v2/scripts/hlab_model_library.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/scripts/hlab_model_library.py",
+      "bytes": 18745,
+      "sha256": "32db63ff4f22dcaa89a7f735c6a1c513e9a9f7923b6d8bd1213e07f5eb3b8079"
+    },
+    {
+      "path": "archive/vals-aligned-v2/scripts/hlab_observation.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/scripts/hlab_observation.py",
+      "bytes": 3333,
+      "sha256": "3313ee517d91b41e75a19f8be9609c824fc609e0fcaadbae1a8a9520c894bb54"
+    },
+    {
+      "path": "archive/vals-aligned-v2/scripts/lab_exec_channel.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/scripts/lab_exec_channel.py",
+      "bytes": 2070,
+      "sha256": "684aeb51be56911c8b8070815e6e562304339c06ca3ee9d13a35b759a9f2bea0"
+    },
+    {
+      "path": "archive/vals-aligned-v2/scripts/request_trace.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/scripts/request_trace.py",
+      "bytes": 15797,
+      "sha256": "176c53b7baf61b888165cf39c140e125c68b9556ac104bf0192ab79606061c1a"
+    },
+    {
+      "path": "archive/vals-aligned-v2/scripts/resume_assets.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/scripts/resume_assets.py",
+      "bytes": 14714,
+      "sha256": "52f302dc557f0a6c6787bdabc34a5374d8725f6913a31762b2391f294570b280"
+    },
+    {
+      "path": "archive/vals-aligned-v2/scripts/run_control_cell.sh",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/scripts/run_control_cell.sh",
+      "bytes": 1365,
+      "sha256": "1a68eefb9a9f464d1a6bbcbb9f9f58a807beef5348959d517a34b49161a2cbce"
+    },
+    {
+      "path": "archive/vals-aligned-v2/scripts/run_recovery_verify.sh",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/scripts/run_recovery_verify.sh",
+      "bytes": 1287,
+      "sha256": "646ca7f379384a237ba63623ca88ea20c2b8fc346c97371937c30a14798341cc"
+    },
+    {
+      "path": "archive/vals-aligned-v2/scripts/run_vals_smoke.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/scripts/run_vals_smoke.py",
+      "bytes": 19142,
+      "sha256": "02a3ab3be2a6eadb2cc255224677f07555af886f6391815f9ea2c5a14f30e488"
+    },
+    {
+      "path": "archive/vals-aligned-v2/scripts/stage_bm2_vals_120.sh",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/scripts/stage_bm2_vals_120.sh",
+      "bytes": 3287,
+      "sha256": "80e54a0fed86555355b4acd16373516edf4bc608e6efb83918cc977dd57cb539"
+    },
+    {
+      "path": "archive/vals-aligned-v2/scripts/vals_batch_120.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/scripts/vals_batch_120.py",
+      "bytes": 28219,
+      "sha256": "99f3f73f04267291bad1399632c4273186eaa27bec0a5e44a99d09cee15b7f25"
+    },
+    {
+      "path": "archive/vals-aligned-v2/truncation-impact-v1.md",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/truncation-impact-v1.md",
+      "bytes": 7423,
+      "sha256": "6192b391180953d3c7a767b28d73006dccfe021d2996c601d539af63b67ef80e"
+    },
+    {
+      "path": "archive/vals-aligned-v2/vals-1.4-public-v1.before-alignment.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/vals-1.4-public-v1.before-alignment.json",
+      "bytes": 1519,
+      "sha256": "86238c63f9bf950ede0691a8dbc627fa56c36a9f53d9093ad07fc1e66c98566a"
+    },
+    {
+      "path": "archive/vals-aligned-v2/vals-aligned-v2-finishprobe.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/vals-aligned-v2-finishprobe.json",
+      "bytes": 5680,
+      "sha256": "08aebf2d83a62ca560dd1adbb818f6d5e11e09f0ef5ef996a1e7706f03b8c0b0"
+    },
+    {
+      "path": "archive/vals-aligned-v2/vals-aligned-v2-verification-v1.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/vals-aligned-v2-verification-v1.json",
+      "bytes": 2018,
+      "sha256": "a1a3888f9372256a8e523c508d8de0a17c09d1a0e47a12d7ad01d3378096cacb"
+    },
+    {
+      "path": "archive/vals-aligned-v2/vals-aligned-v2-verification-v2.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/vals-aligned-v2-verification-v2.json",
+      "bytes": 4527,
+      "sha256": "98d5bcd592e062098f584bdf8202616639eb88fbd7373d49f44219b77d867438"
+    },
+    {
+      "path": "archive/vals-aligned-v2/vals-aligned-v2.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/vals-aligned-v2.json",
+      "bytes": 5869,
+      "sha256": "663a0dc6d366a1992564e95828611b9c72eb271426e967bba29a03155df85920"
+    },
+    {
+      "path": "archive/vals-aligned-v2/vals-setup-alignment-v1.md",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/archive/vals-aligned-v2/vals-setup-alignment-v1.md",
+      "bytes": 8057,
+      "sha256": "95e3e156a17208a8e9a6743931a7f0c088251dfe5f670da93f0487112bd29606"
+    },
+    {
+      "path": "audit/judge-checkpoints/20261210-post-full72/SHA256SUMS.txt",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/audit/judge-checkpoints/20261210-post-full72/SHA256SUMS.txt",
+      "bytes": 1825,
+      "sha256": "2ed3964a222b31ad061cbe326e6b24ddc4245a76032cf2aaa4be0e3362427767"
+    },
+    {
+      "path": "audit/judge-checkpoints/20261210-post-full72/judge-batch-receipt-full72-v2.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/audit/judge-checkpoints/20261210-post-full72/judge-batch-receipt-full72-v2.json",
+      "bytes": 479,
+      "sha256": "d55e05dbb7dc2aab440592b493b264bf769173f5cc8b18446bc06771215c478b"
+    },
+    {
+      "path": "audit/judge-checkpoints/20261210-post-full72/judge-claude-system-cache-ablation-v1.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/audit/judge-checkpoints/20261210-post-full72/judge-claude-system-cache-ablation-v1.json",
+      "bytes": 177,
+      "sha256": "70d44c6dfd5a0aa27e62c251029d5cab0b0fd9b1011db103083498db40314d01"
+    },
+    {
+      "path": "audit/judge-checkpoints/20261210-post-full72/judge-final-results-audit-deepseek-v1.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/audit/judge-checkpoints/20261210-post-full72/judge-final-results-audit-deepseek-v1.json",
+      "bytes": 5242,
+      "sha256": "1e7b09774e797f726ec90817f5e04e6d2eca1bafd9112f21b42afebac56b98a1"
+    },
+    {
+      "path": "audit/judge-checkpoints/20261210-post-full72/judge-full72-cost-audit-v1.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/audit/judge-checkpoints/20261210-post-full72/judge-full72-cost-audit-v1.json",
+      "bytes": 35519,
+      "sha256": "f4b02e1cf2de640bab7bf3e9050f0c28d785050891bcacbe7568d0807b474a94"
+    },
+    {
+      "path": "audit/judge-checkpoints/20261210-post-full72/judge-full72-integrity-verification-v1.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/audit/judge-checkpoints/20261210-post-full72/judge-full72-integrity-verification-v1.json",
+      "bytes": 363,
+      "sha256": "548331054ec3d0d4213f595ff69e9a51889618bd4c0d4f03ed7d39bba5400f10"
+    },
+    {
+      "path": "audit/judge-checkpoints/20261210-post-full72/judge-profiles-v1.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/audit/judge-checkpoints/20261210-post-full72/judge-profiles-v1.json",
+      "bytes": 2251,
+      "sha256": "7865e56818ed5fd089c7703aae833560aa4f9f76c2fcd7800a18c06615d3a9ba"
+    },
+    {
+      "path": "audit/judge-checkpoints/20261210-post-full72/judge-scores-summary-full72-v2.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/audit/judge-checkpoints/20261210-post-full72/judge-scores-summary-full72-v2.json",
+      "bytes": 70822,
+      "sha256": "ff269700b3f8df8797e4a85390cbc2cc865cc8dce5dc6a361e7cbd69ffa63d4d"
+    },
+    {
+      "path": "audit/judge-checkpoints/20261210-post-full72/judge_lab_outputs.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/audit/judge-checkpoints/20261210-post-full72/judge_lab_outputs.py",
+      "bytes": 23821,
+      "sha256": "86f40daaa7f445f91cc0af00be1ca2ada6d23c541d12d2e35c8dc1f6108a09c8"
+    },
+    {
+      "path": "audit/judge-checkpoints/20261210-post-full72/judge_watch_daemon.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/audit/judge-checkpoints/20261210-post-full72/judge_watch_daemon.py",
+      "bytes": 19767,
+      "sha256": "103709adaf442e71935053b1b90ad2bbc4830a84315fcdef5cbae839cbea0826"
+    },
+    {
+      "path": "audit/judge-checkpoints/20261210-post-full72/run_judge_batch.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/audit/judge-checkpoints/20261210-post-full72/run_judge_batch.py",
+      "bytes": 20529,
+      "sha256": "62c5719587e037a4146d7c197cf17efa59c3aeb14d125b00c9c5459778aee42b"
+    },
+    {
+      "path": "audit/judge-checkpoints/20261210-post-full72/test_judge_lab_outputs.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/audit/judge-checkpoints/20261210-post-full72/test_judge_lab_outputs.py",
+      "bytes": 18244,
+      "sha256": "18d53acae07b6dcf67d2bae124479dfd2480f02d3d8fde71ac6c2b0e392d3b68"
+    },
+    {
+      "path": "audit/judge-checkpoints/20261210-post-full72/verify_judge_inputs.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/audit/judge-checkpoints/20261210-post-full72/verify_judge_inputs.py",
+      "bytes": 6247,
+      "sha256": "33dfb54618e807049026ef92ebf6a4763a235e738399601117f4c298024ab29e"
+    },
+    {
+      "path": "audit/judge-full72-cost-audit-v1.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/audit/judge-full72-cost-audit-v1.json",
+      "bytes": 35519,
+      "sha256": "f4b02e1cf2de640bab7bf3e9050f0c28d785050891bcacbe7568d0807b474a94"
+    },
+    {
+      "path": "audit/judge-full72-integrity-verification-v1.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/audit/judge-full72-integrity-verification-v1.json",
+      "bytes": 363,
+      "sha256": "548331054ec3d0d4213f595ff69e9a51889618bd4c0d4f03ed7d39bba5400f10"
+    },
+    {
+      "path": "audit/judge-scores-summary-full72-v2.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/audit/judge-scores-summary-full72-v2.json",
+      "bytes": 70822,
+      "sha256": "ff269700b3f8df8797e4a85390cbc2cc865cc8dce5dc6a361e7cbd69ffa63d4d"
+    },
+    {
+      "path": "audit/vals-120-preflight-status-v1.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/audit/vals-120-preflight-status-v1.json",
+      "bytes": 1243,
+      "sha256": "b4cb6739f5b62f4014fbc5cb6868ec2fbaad319d6e984f2ecd04062d7d76f13f"
+    },
+    {
+      "path": "configs/vals-1.4-public-v1.json",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/configs/vals-1.4-public-v1.json",
+      "bytes": 1519,
+      "sha256": "86238c63f9bf950ede0691a8dbc627fa56c36a9f53d9093ad07fc1e66c98566a"
+    },
+    {
+      "path": "scripts/judge_lab_outputs.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/scripts/judge_lab_outputs.py",
+      "bytes": 23821,
+      "sha256": "86f40daaa7f445f91cc0af00be1ca2ada6d23c541d12d2e35c8dc1f6108a09c8"
+    },
+    {
+      "path": "scripts/judge_watch_daemon.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/scripts/judge_watch_daemon.py",
+      "bytes": 19767,
+      "sha256": "103709adaf442e71935053b1b90ad2bbc4830a84315fcdef5cbae839cbea0826"
+    },
+    {
+      "path": "scripts/run_judge_batch.py",
+      "sourceLocal": "/Users/yangjingchi/Desktop/XYZ-Aquila/research/official-evals/scripts/run_judge_batch.py",
+      "bytes": 20529,
+      "sha256": "62c5719587e037a4146d7c197cf17efa59c3aeb14d125b00c9c5459778aee42b"
+    }
+  ],
+  "intendedIndexLinks": [
+    {
+      "label": "完整材料包（ZIP）",
+      "path": "https://github.com/YangJingchi-WHUHKU/hlb-eval-report-evidence/blob/v1/hlb-eval-report-evidence-v1.zip"
+    },
+    {
+      "label": "源文件 SHA-256 总清单",
+      "path": "https://github.com/YangJingchi-WHUHKU/hlb-eval-report-evidence/blob/v1/SHA256SUMS.txt"
+    },
+    {
+      "label": "Setup 端到端验收",
+      "path": "https://github.com/YangJingchi-WHUHKU/hlb-eval-report-evidence/blob/v1/sources/archive/vals-aligned-v2/vals-aligned-v2-verification-v2.json"
+    },
+    {
+      "label": "Setup 封存说明",
+      "path": "https://github.com/YangJingchi-WHUHKU/hlb-eval-report-evidence/blob/v1/sources/archive/vals-aligned-v2/README.md"
+    },
+    {
+      "label": "Setup 封存校验",
+      "path": "https://github.com/YangJingchi-WHUHKU/hlb-eval-report-evidence/blob/v1/sources/archive/vals-aligned-v2/SEAL-v2.json"
+    },
+    {
+      "label": "Setup 完整日志",
+      "path": "https://github.com/YangJingchi-WHUHKU/hlb-eval-report-evidence/blob/v1/sources/archive/vals-aligned-v2/EXPERIMENT_LOG_2026-12-09.md"
+    },
+    {
+      "label": "Governance / Judge 工作日志",
+      "path": "https://github.com/YangJingchi-WHUHKU/hlb-eval-report-evidence/blob/v1/sources/JUDGE_EXPERIMENT_LOG.md"
+    },
+    {
+      "label": "72 单元成绩",
+      "path": "https://github.com/YangJingchi-WHUHKU/hlb-eval-report-evidence/blob/v1/sources/audit/judge-checkpoints/20261210-post-full72/judge-scores-summary-full72-v2.json"
+    },
+    {
+      "label": "72 单元完整性验收",
+      "path": "https://github.com/YangJingchi-WHUHKU/hlb-eval-report-evidence/blob/v1/sources/audit/judge-checkpoints/20261210-post-full72/judge-full72-integrity-verification-v1.json"
+    },
+    {
+      "label": "Judge 费用审计",
+      "path": "https://github.com/YangJingchi-WHUHKU/hlb-eval-report-evidence/blob/v1/sources/audit/judge-checkpoints/20261210-post-full72/judge-full72-cost-audit-v1.json"
+    },
+    {
+      "label": "Judge 最终实现",
+      "path": "https://github.com/YangJingchi-WHUHKU/hlb-eval-report-evidence/blob/v1/sources/scripts/judge_lab_outputs.py"
+    },
+    {
+      "label": "Judge 批量入口",
+      "path": "https://github.com/YangJingchi-WHUHKU/hlb-eval-report-evidence/blob/v1/sources/scripts/run_judge_batch.py"
+    },
+    {
+      "label": "流式评分入口",
+      "path": "https://github.com/YangJingchi-WHUHKU/hlb-eval-report-evidence/blob/v1/sources/scripts/judge_watch_daemon.py"
+    },
+    {
+      "label": "Judge 最终备份哈希",
+      "path": "https://github.com/YangJingchi-WHUHKU/hlb-eval-report-evidence/blob/v1/sources/audit/judge-checkpoints/20261210-post-full72/SHA256SUMS.txt"
+    }
+  ],
+  "scope": "配置、实现、结果汇总与审计证据；不含原始模型对话、原始答卷、SDK 凭据环境文件或密钥。"
+}

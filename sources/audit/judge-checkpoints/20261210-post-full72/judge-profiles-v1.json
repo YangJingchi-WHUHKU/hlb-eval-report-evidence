@@ -1,0 +1,35 @@
+{
+  "schema": "aa-vals-judge-profiles-v1",
+  "upstream": {
+    "version": "1.4.0",
+    "commit": "580611b6af43152162546fffad8b0143938a397f",
+    "evaluator": "lab_core.evaluation.run_eval"
+  },
+  "aa-v1.0": {
+    "judgeModels": ["gemini-3.1-pro-preview"],
+    "aggregation": "single-judge-all-pass-and-criterion-fraction",
+    "exactFilenames": true,
+    "disableLlmFilenameMatching": true,
+    "docxTrackChanges": "all",
+    "hallucinationGate": false,
+    "promptSource": "https://artificialanalysis.ai/methodology/intelligence-benchmarking#harvey-lab-aa-v11",
+    "protocolSource": "https://artificialanalysis.ai/articles/harvey-lab-aa",
+    "promptAssembly": "aa-context-and-criterion-combined-local-v1",
+    "compatibilityNote": "The official publication supplies the prompt text, one-judge model family, exact-filename policy and aggregation, not the complete original message-assembly source. The published context and criterion templates are concatenated in one native Judge user request; no inventing of an official message role boundary. Current prompt text is not asserted to be byte-identical to the retired v1.0 internal release.",
+    "parallel": 6
+  },
+  "vals-v1.1": {
+    "judgeModels": ["claude-sonnet-4-6", "gpt-5.5"],
+    "aggregation": "native-dual-criterion-fraction-and-dual-all-pass-rate",
+    "docxTrackChanges": "all",
+    "promptSource": "upstream:lab_core/evaluation/prompts/rubric_criterion.txt",
+    "protocolSource": "https://www.vals.ai/benchmarks/hlab",
+    "reasoningNote": "Preserve the selected upstream Judge request for Claude Sonnet 4.6 untouched, and inject reasoning={'effort': 'medium'} on GPT-5.5 Responses API calls via RecordingJudge request_overrides to match the published HLAB-Vals-1.1 specification.",
+    "parallel": 6
+  },
+  "execution": {
+    "credentials": "Inject the official provider credentials only after the user approves the concrete pilot. Do not route these model names to inferhub aliases or to an unapproved paid gateway.",
+    "outputs": "Scores and traces are written beside, never into, the frozen answer output directories.",
+    "pandoc": "Use the existing lab-sandbox sha256:13aaf4d0ba3fd0436a4f6a0793b3a35473bcc539bcbc079c977b47539e6ba1af, verified to contain pandoc 3.11."
+  }
+}
