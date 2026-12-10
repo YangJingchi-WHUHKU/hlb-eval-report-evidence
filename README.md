@@ -21,6 +21,11 @@
 - [流式评分入口](https://github.com/YangJingchi-WHUHKU/hlb-eval-report-evidence/blob/v1/sources/scripts/judge_watch_daemon.py)
 - [Judge 最终备份哈希](https://github.com/YangJingchi-WHUHKU/hlb-eval-report-evidence/blob/v1/sources/audit/judge-checkpoints/20261210-post-full72/SHA256SUMS.txt)
 
+## 数据迁移
+
+- [BM2 两个项目数据根迁移至 PFS：内容校验、原路径链接与清理回执](MIGRATION.md)。
+- [迁移结构化回执](migration-receipt.json)：源与目标零内容差异，5 个 AA 原始文件哈希复核通过。未公开大批原始模型对话、答卷或凭据。
+
 ## 原生源文件
 
 全部源文件位于 `sources/`，目录结构与实验项目一致。源路径与逐文件哈希见 `source-manifest.json`。
