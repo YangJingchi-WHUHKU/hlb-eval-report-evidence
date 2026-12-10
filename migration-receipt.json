@@ -1,0 +1,50 @@
+{
+  "schema": "hlb-migration-complete-v1",
+  "completedOn": "2026-12-10",
+  "sourceBytes": 214809258030,
+  "scope": [
+    {
+      "name": "aa",
+      "originalPath": "/data/yangjingchi/harvey-lab-public-evaluation/rollout-execution-v1",
+      "destination": "/pfs1/agentic-posttraining/yangjingchi/hlb-eval-evacuation-20261210/aa-rollout-execution-v1",
+      "bytes": 30732847516,
+      "checksumDifferences": 0,
+      "validationGroups": 7,
+      "validationGroupsPassed": 7,
+      "oldCopyRemoved": true,
+      "originalPathIsVerifiedSymlink": true,
+      "diskBytesReclaimed": 31464972288
+    },
+    {
+      "name": "g4",
+      "originalPath": "/data/yangjingchi/official-evals-g4/work",
+      "destination": "/pfs1/agentic-posttraining/yangjingchi/hlb-eval-evacuation-20261210/g4-work",
+      "bytes": 184096410514,
+      "checksumDifferences": 0,
+      "fullTreeValidationPassed": true,
+      "oldCopyRemoved": true,
+      "originalPathIsVerifiedSymlink": true,
+      "canonicalHashAnchorsPassed": 2
+    }
+  ],
+  "aaInventoryAnchorsPassed": 5,
+  "destinationRoot": "/pfs1/agentic-posttraining/yangjingchi/hlb-eval-evacuation-20261210",
+  "ancillaryChecks": {
+    "deepSeekNestedTaskGroupsPassed": 4,
+    "differenceDetectorSelfTest": "pass",
+    "noLabSandboxContainersObserved": true
+  },
+  "issuesRetained": [
+    "早期的SSH与鉴权路径不稳定，后续采用已验证的BM2直连与复用控制连接；未开始新的模型或付费评分任务。",
+    "被停止的旧串行校验与空日志解析异常未用作验收依据；AA最终七组完整校验逐一复核，DeepSeek另有四组追加复验。",
+    "G4清理日志早期把df的列标题Avail当作数值，后续空间数字直接回读df，没有据此编造释放量。"
+  ],
+  "diskSpaceInterpretation": "磁盘可用空间包含其他清理任务带来的变化，不把全机增量都归为本项目。",
+  "coreBundle": {
+    "sourceFiles": 55,
+    "zipBytes": 180188,
+    "zipSha256": "9b58144f8c8653c441f925a617f913032260c0cc21322c0576476b1aa7828e1f"
+  },
+  "rawDataSharedPublicly": false,
+  "credentialsIncluded": false
+}
